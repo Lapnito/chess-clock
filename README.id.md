@@ -6,9 +6,9 @@
 
 ### Jam permainan terakhir yang perlu kamu unduh. Jam untuk catur, Go, shogi, dan permainan papan — setiap kontrol waktu yang ada, angka raksasa terbaca dari seberang meja, 2–6 pemain, 100% offline. Tanpa iklan. Tanpa akun. Tanpa internet.
 
-[![Unduh di App Store](https://img.shields.io/badge/App_Store-Unduh-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
+[![Unduh di App Store](https://img.shields.io/badge/App_Store-Unduh-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Unduh-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
-![Platform](https://img.shields.io/badge/Platform-iOS-lightgrey)
+![Platform](https://img.shields.io/badge/Platform-iOS%20%7C%20Android-lightgrey)
 ![Harga](https://img.shields.io/badge/Harga-Gratis-brightgreen)
 ![Privasi](https://img.shields.io/badge/Privasi-Tanpa%20Data-success)
 

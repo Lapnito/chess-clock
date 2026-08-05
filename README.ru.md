@@ -6,7 +6,7 @@
 
 ### Последние игровые часы, которые вы скачаете. Часы для шахмат, го, сёги и настольных игр — все контроли времени, какие существуют, огромные цифры, читаемые через весь стол, 2–6 игроков, 100% офлайн. Без рекламы. Без аккаунта. Без интернета.
 
-[![Загрузить в App Store](https://img.shields.io/badge/App_Store-Загрузить-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
+[![Загрузить в App Store](https://img.shields.io/badge/App_Store-Загрузить-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Скачать-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
 ![Платформа](https://img.shields.io/badge/Платформа-iOS-lightgrey)
 ![Цена](https://img.shields.io/badge/Цена-Бесплатно-brightgreen)

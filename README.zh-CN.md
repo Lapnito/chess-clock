@@ -6,7 +6,7 @@
 
 ### 你会下载的最后一个对局钟。专为国际象棋、围棋、将棋和桌游打造——涵盖所有存在的时间规则，隔着整张桌子也能看清的超大数字，2–6 名玩家，100% 离线。无广告。无账号。无需联网。
 
-[![在 App Store 下载](https://img.shields.io/badge/App_Store-下载-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
+[![在 App Store 下载](https://img.shields.io/badge/App_Store-下载-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-下载-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
 ![平台](https://img.shields.io/badge/平台-iOS-lightgrey)
 ![价格](https://img.shields.io/badge/价格-免费-brightgreen)

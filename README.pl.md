@@ -6,7 +6,7 @@
 
 ### Ostatni zegar do gier, jaki pobierzesz. Zegar do szachów, Go, shogi i gier planszowych — każda istniejąca kontrola czasu, ogromne cyfry czytelne z drugiej strony stołu, 2–6 graczy, 100% offline. Bez reklam. Bez konta. Bez internetu.
 
-[![Pobierz z App Store](https://img.shields.io/badge/App_Store-Pobierz-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
+[![Pobierz z App Store](https://img.shields.io/badge/App_Store-Pobierz-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Pobierz-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
 ![Platforma](https://img.shields.io/badge/Platforma-iOS-lightgrey)
 ![Cena](https://img.shields.io/badge/Cena-Za%20darmo-brightgreen)

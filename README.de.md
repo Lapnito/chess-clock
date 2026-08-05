@@ -6,7 +6,7 @@
 
 ### Die letzte Spieluhr, die du herunterlädst. Uhr für Schach, Go, Shogi und Brettspiele — jede existierende Bedenkzeit, riesige Ziffern quer über den Tisch lesbar, 2–6 Spieler, 100% offline. Keine Werbung. Kein Konto. Kein Internet.
 
-[![Im App Store laden](https://img.shields.io/badge/App_Store-Laden-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
+[![Im App Store laden](https://img.shields.io/badge/App_Store-Laden-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Herunterladen-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
 ![Plattform](https://img.shields.io/badge/Plattform-iOS-lightgrey)
 ![Preis](https://img.shields.io/badge/Preis-Kostenlos-brightgreen)

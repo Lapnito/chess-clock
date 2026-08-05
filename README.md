@@ -6,9 +6,9 @@
 
 ### The last game clock you'll ever download. A dedicated clock for chess, go, shogi and board games — every time control that exists, giant digits you can read across the table, 2–6 players, 100% offline. No ads. No account. No internet.
 
-[![Download on the App Store](https://img.shields.io/badge/App_Store-Download-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
+[![Download on the App Store](https://img.shields.io/badge/App_Store-Download-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Get%20it%20on-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
-![Platform](https://img.shields.io/badge/Platform-iOS-lightgrey)
+![Platform](https://img.shields.io/badge/Platform-iOS%20%7C%20Android-lightgrey)
 ![Price](https://img.shields.io/badge/Price-Free-brightgreen)
 ![License](https://img.shields.io/badge/License-Proprietary-blue)
 ![Privacy](https://img.shields.io/badge/Privacy-No%20Data%20Collected-success)

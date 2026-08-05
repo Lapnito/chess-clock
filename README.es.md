@@ -6,7 +6,7 @@
 
 ### El último reloj de juego que descargarás. Reloj para ajedrez, go, shogi y juegos de mesa — todos los controles de tiempo que existen, dígitos gigantes legibles desde el otro lado de la mesa, 2–6 jugadores, 100% sin conexión. Sin anuncios. Sin cuenta. Sin internet.
 
-[![Descargar en el App Store](https://img.shields.io/badge/App_Store-Descargar-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
+[![Descargar en el App Store](https://img.shields.io/badge/App_Store-Descargar-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Descargar-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
 ![Plataforma](https://img.shields.io/badge/Plataforma-iOS-lightgrey)
 ![Precio](https://img.shields.io/badge/Precio-Gratis-brightgreen)

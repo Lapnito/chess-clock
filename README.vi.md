@@ -6,7 +6,7 @@
 
 ### Chiếc đồng hồ chơi cờ cuối cùng bạn cần tải. Đồng hồ cho cờ vua, cờ vây, shogi và các trò chơi bàn cờ — mọi chế độ kiểm soát thời gian hiện có, chữ số khổng lồ đọc được từ đầu kia bàn, 2–6 người chơi, 100% ngoại tuyến. Không quảng cáo. Không tài khoản. Không internet.
 
-[![Tải trên App Store](https://img.shields.io/badge/App_Store-Tải%20về-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
+[![Tải trên App Store](https://img.shields.io/badge/App_Store-Tải%20về-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Tải%20xuống-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
 ![Nền tảng](https://img.shields.io/badge/Nền%20tảng-iOS-lightgrey)
 ![Giá](https://img.shields.io/badge/Giá-Miễn%20phí-brightgreen)

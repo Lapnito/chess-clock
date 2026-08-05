@@ -6,7 +6,7 @@
 
 ### Останній ігровий годинник, який ви завантажите. Годинник для шахів, Го, сьоґі та настільних ігор — будь-який контроль часу, що існує, величезні цифри, читабельні через увесь стіл, 2–6 гравців, 100% офлайн. Без реклами. Без акаунта. Без інтернету.
 
-[![Завантажити в App Store](https://img.shields.io/badge/App_Store-Завантажити-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
+[![Завантажити в App Store](https://img.shields.io/badge/App_Store-Завантажити-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Завантажити-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
 ![Платформа](https://img.shields.io/badge/Платформа-iOS-lightgrey)
 ![Ціна](https://img.shields.io/badge/Ціна-Безкоштовно-brightgreen)

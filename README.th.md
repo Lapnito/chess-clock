@@ -6,7 +6,7 @@
 
 ### นาฬิกาเกมเรือนสุดท้ายที่คุณต้องดาวน์โหลด นาฬิกาสำหรับหมากรุก โกะ โชกิ และเกมกระดาน — รองรับทุกระบบควบคุมเวลาที่มี ตัวเลขขนาดใหญ่อ่านได้จากอีกฝั่งของโต๊ะ เล่นได้ 2–6 คน ออฟไลน์ 100% ไม่มีโฆษณา ไม่ต้องมีบัญชี ไม่ต้องใช้อินเทอร์เน็ต
 
-[![ดาวน์โหลดบน App Store](https://img.shields.io/badge/App_Store-ดาวน์โหลด-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
+[![ดาวน์โหลดบน App Store](https://img.shields.io/badge/App_Store-ดาวน์โหลด-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-ดาวน์โหลด-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
 ![แพลตฟอร์ม](https://img.shields.io/badge/แพลตฟอร์ม-iOS-lightgrey)
 ![ราคา](https://img.shields.io/badge/ราคา-ฟรี-brightgreen)

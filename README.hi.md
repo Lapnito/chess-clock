@@ -6,7 +6,7 @@
 
 ### आखिरी गेम घड़ी जो आप डाउनलोड करेंगे। शतरंज, गो, शोगी और बोर्ड गेम के लिए समर्पित घड़ी — मौजूद हर टाइम कंट्रोल, मेज़ के उस पार से पढ़े जाने वाले विशाल अंक, 2–6 खिलाड़ी, 100% ऑफ़लाइन। कोई विज्ञापन नहीं। कोई खाता नहीं। कोई इंटरनेट नहीं।
 
-[![App Store से डाउनलोड करें](https://img.shields.io/badge/App_Store-डाउनलोड-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
+[![App Store से डाउनलोड करें](https://img.shields.io/badge/App_Store-डाउनलोड-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-डाउनलोड-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
 ![प्लेटफ़ॉर्म](https://img.shields.io/badge/प्लेटफ़ॉर्म-iOS-lightgrey)
 ![कीमत](https://img.shields.io/badge/कीमत-मुफ़्त-brightgreen)

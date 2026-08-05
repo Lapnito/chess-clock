@@ -6,7 +6,7 @@
 
 ### 더는 다른 대국 시계를 받을 필요가 없습니다. 체스, 바둑, 쇼기, 보드게임 전용 시계 — 존재하는 모든 시간 방식, 테이블 건너편에서도 읽히는 큼직한 숫자, 2~6명, 100% 오프라인. 광고 없음. 계정 없음. 인터넷 없음.
 
-[![App Store에서 다운로드](https://img.shields.io/badge/App_Store-다운로드-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
+[![App Store에서 다운로드](https://img.shields.io/badge/App_Store-다운로드-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-다운로드-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
 ![플랫폼](https://img.shields.io/badge/플랫폼-iOS-lightgrey)
 ![가격](https://img.shields.io/badge/가격-무료-brightgreen)

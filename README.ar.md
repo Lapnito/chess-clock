@@ -6,7 +6,7 @@
 
 ### آخر ساعة ألعاب ستنزّلها. ساعة للشطرنج وجو والشوغي وألعاب الطاولة — كل نظام توقيت موجود، أرقام ضخمة تُقرأ عبر الطاولة، من 2 إلى 6 لاعبين، تعمل دون إنترنت 100%. بلا إعلانات. بلا حساب. بلا إنترنت.
 
-[![حمّل من App Store](https://img.shields.io/badge/App_Store-تحميل-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
+[![حمّل من App Store](https://img.shields.io/badge/App_Store-تحميل-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-تنزيل-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
 ![المنصة](https://img.shields.io/badge/المنصة-iOS-lightgrey)
 ![السعر](https://img.shields.io/badge/السعر-مجاني-brightgreen)

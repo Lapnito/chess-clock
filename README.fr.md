@@ -6,7 +6,7 @@
 
 ### La dernière pendule de jeu que vous téléchargerez. Pour les échecs, le go, le shogi et les jeux de société — toutes les cadences qui existent, chiffres géants lisibles à travers la table, 2 à 6 joueurs, 100% hors ligne. Sans publicité. Sans compte. Sans internet.
 
-[![Télécharger dans l'App Store](https://img.shields.io/badge/App_Store-Télécharger-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
+[![Télécharger dans l'App Store](https://img.shields.io/badge/App_Store-Télécharger-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Télécharger-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
 ![Plateforme](https://img.shields.io/badge/Plateforme-iOS-lightgrey)
 ![Prix](https://img.shields.io/badge/Prix-Gratuit-brightgreen)

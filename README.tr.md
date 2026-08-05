@@ -6,9 +6,9 @@
 
 ### İndireceğin son oyun saati. Satranç, go, shogi ve masa oyunları için özel bir saat — var olan tüm zaman kontrolleri, masanın öbür ucundan okunan dev rakamlar, 2-6 oyuncu, %100 çevrimdışı. Reklam yok. Hesap yok. İnternet yok.
 
-[![App Store'dan İndir](https://img.shields.io/badge/App_Store-İndir-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
+[![App Store'dan İndir](https://img.shields.io/badge/App_Store-İndir-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-İndir-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
-![Platform](https://img.shields.io/badge/Platform-iOS-lightgrey)
+![Platform](https://img.shields.io/badge/Platform-iOS%20%7C%20Android-lightgrey)
 ![Fiyat](https://img.shields.io/badge/Fiyat-Ücretsiz-brightgreen)
 ![Gizlilik](https://img.shields.io/badge/Gizlilik-Veri%20Yok-success)
 

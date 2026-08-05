@@ -6,7 +6,7 @@
 
 ### もう他の対局時計は要りません。チェス・囲碁・将棋・ボードゲーム専用の時計——存在するあらゆる持ち時間方式、卓の向こうからでも読める巨大な数字、2〜6人対応、100%オフライン。広告なし。アカウント不要。インターネット不要。
 
-[![App Store でダウンロード](https://img.shields.io/badge/App_Store-ダウンロード-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
+[![App Store でダウンロード](https://img.shields.io/badge/App_Store-ダウンロード-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-ダウンロード-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
 ![プラットフォーム](https://img.shields.io/badge/対応-iOS-lightgrey)
 ![価格](https://img.shields.io/badge/価格-無料-brightgreen)

@@ -6,9 +6,9 @@
 
 ### De laatste spelklok die je downloadt. Klok voor schaken, Go, shogi en bordspellen — elke bedenktijd die bestaat, enorme cijfers leesbaar aan de overkant van de tafel, 2–6 spelers, 100% offline. Geen advertenties. Geen account. Geen internet.
 
-[![Download in de App Store](https://img.shields.io/badge/App_Store-Downloaden-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
+[![Download in de App Store](https://img.shields.io/badge/App_Store-Downloaden-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Downloaden-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
-![Platform](https://img.shields.io/badge/Platform-iOS-lightgrey)
+![Platform](https://img.shields.io/badge/Platform-iOS%20%7C%20Android-lightgrey)
 ![Prijs](https://img.shields.io/badge/Prijs-Gratis-brightgreen)
 ![Privacy](https://img.shields.io/badge/Privacy-Geen%20data-success)
 

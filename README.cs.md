@@ -6,7 +6,7 @@
 
 ### Poslední herní hodiny, které si kdy stáhnete. Hodiny pro šachy, go, shogi i deskovky — každý časový režim, který existuje, obří číslice čitelné přes celý stůl, 2–6 hráčů, 100% offline. Žádné reklamy. Žádný účet. Žádný internet.
 
-[![Stáhnout v App Store](https://img.shields.io/badge/App_Store-Stáhnout-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
+[![Stáhnout v App Store](https://img.shields.io/badge/App_Store-Stáhnout-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Stáhnout-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
 ![Platforma](https://img.shields.io/badge/Platforma-iOS-lightgrey)
 ![Cena](https://img.shields.io/badge/Cena-Zdarma-brightgreen)
