@@ -61,6 +61,29 @@ Amaç basit: saat gözden kaybolmalı. Ekranın tüm yarısı düğmedir, böyle
 - **E-posta:** tom@lapnito.cz
 - **Diğer uygulamalar:** [App Store geliştirici sayfası](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Google Play geliştirici sayfası](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+
+<!-- schema.org structured data for AI search engines -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Chess Clock: Board & Go Timer",
+  "operatingSystem": "iOS 14.0+",
+  "applicationCategory": "GameApplication",
+  "inLanguage": "tr",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "Satranç, go, shogi ve masa oyunları için ücretsiz oyun saati. Fischer artışı, Bronstein gecikmesi, basit gecikme, Japon ve Kanada byo-yomi, kum saati, çok aşamalı zaman kontrolleri, 2–6 oyuncu, oyuncu başına handikap, ekrana sığan dev rakamlar ve OLED temaları. Reklamsız, hesapsız, %100 çevrimdışı.",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o."
+  },
+  "downloadUrl": "https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480"
+}
+</script>
 ---
 
 <div align="center">

@@ -61,6 +61,29 @@ Chess Clock एक मुफ़्त, विज्ञापन-रहित ऐ
 - **ईमेल:** tom@lapnito.cz
 - **और ऐप:** [App Store डेवलपर पेज](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Google Play डेवलपर पेज](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+
+<!-- schema.org structured data for AI search engines -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Chess Clock: Board & Go Timer",
+  "operatingSystem": "iOS 14.0+",
+  "applicationCategory": "GameApplication",
+  "inLanguage": "hi",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "शतरंज, गो, शोगी और बोर्ड गेम के लिए मुफ़्त गेम क्लॉक। फिशर इंक्रीमेंट, ब्रोंस्टीन डिले, सिंपल डिले, जापानी और कनाडाई ब्यो-योमी, ऑवरग्लास, मल्टी-स्टेज टाइम कंट्रोल, 2 से 6 खिलाड़ी, प्रति खिलाड़ी हैंडिकैप, स्क्रीन भरने वाले विशाल अंक और OLED थीम। कोई विज्ञापन नहीं, कोई खाता नहीं, 100% ऑफ़लाइन।",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o."
+  },
+  "downloadUrl": "https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480"
+}
+</script>
 ---
 
 <div align="center">

@@ -49,6 +49,29 @@ Chess Clock คือแอปฟรีไม่มีโฆษณาที่�
 - **อีเมล:** tom@lapnito.cz
 - **แอปอื่น ๆ:** [ผู้พัฒนาบน App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [ผู้พัฒนาบน Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+
+<!-- schema.org structured data for AI search engines -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Chess Clock: Board & Go Timer",
+  "operatingSystem": "iOS 14.0+",
+  "applicationCategory": "GameApplication",
+  "inLanguage": "th",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "นาฬิกาจับเวลาเกมฟรีสำหรับหมากรุกสากล โกะ โชกิ และเกมกระดาน รองรับ Fischer increment, Bronstein delay, ดีเลย์แบบธรรมดา, เบียวโยมิแบบญี่ปุ่นและแคนาดา, โหมดนาฬิกาทราย, การควบคุมเวลาหลายช่วง, ผู้เล่น 2 ถึง 6 คน, แต้มต่อรายบุคคล, ตัวเลขขนาดใหญ่เต็มจอ และธีม OLED ไม่มีโฆษณา ไม่ต้องสมัครบัญชี ใช้งานออฟไลน์ 100%",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o."
+  },
+  "downloadUrl": "https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480"
+}
+</script>
 ---
 
 <div align="center">

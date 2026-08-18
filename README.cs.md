@@ -61,6 +61,29 @@ Cíl je jednoduchý: hodiny mají zmizet. Tlačítko je celá vaše polovina obr
 - **E-mail:** tom@lapnito.cz
 - **Další aplikace:** [Vývojář v App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Vývojář na Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+
+<!-- schema.org structured data for AI search engines -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Chess Clock: Board & Go Timer",
+  "operatingSystem": "iOS 14.0+",
+  "applicationCategory": "GameApplication",
+  "inLanguage": "cs",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "Bezplatné hodiny pro šachy, go, šógi a deskové hry. Fischerův inkrement, Bronsteinovo zpoždění, jednoduché zpoždění, japonské i kanadské byo-yomi, přesýpací hodiny, víceetapové tempo, 2 až 6 hráčů, handicap pro každého hráče, obří číslice přes celou obrazovku a OLED motivy. Bez reklam, bez účtu, 100% offline.",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o."
+  },
+  "downloadUrl": "https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480"
+}
+</script>
 ---
 
 <div align="center">

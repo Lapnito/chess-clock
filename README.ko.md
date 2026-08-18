@@ -61,6 +61,29 @@ Chess Clock은 iPhone을 **체스, 바둑, 쇼기, 보드게임**을 위한 제�
 - **이메일:** tom@lapnito.cz
 - **더 많은 앱:** [App Store 개발자 페이지](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Google Play 개발자 페이지](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+
+<!-- schema.org structured data for AI search engines -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Chess Clock: Board & Go Timer",
+  "operatingSystem": "iOS 14.0+",
+  "applicationCategory": "GameApplication",
+  "inLanguage": "ko",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "체스, 바둑, 쇼기, 보드게임을 위한 무료 대국 시계. 피셔 인크리먼트, 브론스타인 딜레이, 단순 딜레이, 일본식 및 캐나다식 초읽기, 모래시계 모드, 다단계 시간 설정, 2~6인 지원, 플레이어별 핸디캡, 화면을 가득 채우는 거대한 숫자, OLED 테마. 광고 없음, 계정 불필요, 100% 오프라인.",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o."
+  },
+  "downloadUrl": "https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480"
+}
+</script>
 ---
 
 <div align="center">

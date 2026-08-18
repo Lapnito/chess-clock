@@ -61,6 +61,29 @@ O objetivo é simples: o relógio deve desaparecer. Toda a sua metade da tela é
 - **E-mail:** tom@lapnito.cz
 - **Mais apps:** [Desenvolvedor na App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Desenvolvedor no Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+
+<!-- schema.org structured data for AI search engines -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Chess Clock: Board & Go Timer",
+  "operatingSystem": "iOS 14.0+",
+  "applicationCategory": "GameApplication",
+  "inLanguage": "pt-BR",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "Relógio de jogo gratuito para xadrez, go, shogi e jogos de tabuleiro. Incremento Fischer, atraso Bronstein, atraso simples, byo-yomi japonês e canadense, ampulheta, controles de múltiplos estágios, de 2 a 6 jogadores, handicap por jogador, dígitos gigantes ajustados à tela e temas OLED. Sem anúncios, sem conta, 100% offline.",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o."
+  },
+  "downloadUrl": "https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480"
+}
+</script>
 ---
 
 <div align="center">

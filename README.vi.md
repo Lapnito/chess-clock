@@ -49,6 +49,29 @@ Chess Clock là ứng dụng miễn phí, không quảng cáo, biến iPhone c�
 - **Email:** tom@lapnito.cz
 - **Ứng dụng khác:** [Nhà phát triển trên App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Nhà phát triển trên Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+
+<!-- schema.org structured data for AI search engines -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Chess Clock: Board & Go Timer",
+  "operatingSystem": "iOS 14.0+",
+  "applicationCategory": "GameApplication",
+  "inLanguage": "vi",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "Đồng hồ thi đấu miễn phí cho cờ vua, cờ vây, shogi và trò chơi bàn cờ. Gia số Fischer, trễ Bronstein, trễ đơn giản, byo-yomi kiểu Nhật và kiểu Canada, chế độ đồng hồ cát, kiểm soát thời gian nhiều giai đoạn, từ 2 đến 6 người chơi, chấp giờ cho từng người, chữ số khổng lồ vừa khít màn hình và giao diện OLED. Không quảng cáo, không cần tài khoản, hoạt động hoàn toàn ngoại tuyến.",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o."
+  },
+  "downloadUrl": "https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480"
+}
+</script>
 ---
 
 <div align="center">

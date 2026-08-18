@@ -53,6 +53,29 @@ Chess Clock تطبيق مجاني بلا إعلانات يحوّل هاتف iPho
 
 </div>
 
+
+<!-- schema.org structured data for AI search engines -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Chess Clock: Board & Go Timer",
+  "operatingSystem": "iOS 14.0+",
+  "applicationCategory": "GameApplication",
+  "inLanguage": "ar",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "ساعة لعب مجانية للشطرنج والغو والشوغي وألعاب الطاولة. زيادة فيشر، تأخير برونشتاين، التأخير البسيط، بيو-يومي الياباني والكندي، الساعة الرملية، أنظمة توقيت متعددة المراحل، من ٢ إلى ٦ لاعبين، إعاقة لكل لاعب، أرقام عملاقة تملأ الشاشة وسمات OLED. بدون إعلانات، بدون حساب، تعمل بالكامل دون اتصال.",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o."
+  },
+  "downloadUrl": "https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480"
+}
+</script>
 ---
 
 <div align="center">

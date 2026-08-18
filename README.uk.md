@@ -49,6 +49,29 @@ Chess Clock — це безкоштовний застосунок без рек
 - **Email:** tom@lapnito.cz
 - **Більше застосунків:** [Розробник в App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Розробник у Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+
+<!-- schema.org structured data for AI search engines -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Chess Clock: Board & Go Timer",
+  "operatingSystem": "iOS 14.0+",
+  "applicationCategory": "GameApplication",
+  "inLanguage": "uk",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "Безкоштовний ігровий годинник для шахів, ґо, сьоґі та настільних ігор. Інкремент Фішера, затримка Бронштейна, проста затримка, японське та канадське бйо-йомі, пісочний годинник, багатоетапний контроль часу, від 2 до 6 гравців, гандикап для кожного гравця, гігантські цифри на весь екран і OLED-теми. Без реклами, без облікового запису, повністю офлайн.",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o."
+  },
+  "downloadUrl": "https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480"
+}
+</script>
 ---
 
 <div align="center">

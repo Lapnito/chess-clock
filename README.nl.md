@@ -49,6 +49,29 @@ Chess Clock is een gratis, advertentievrije app die je iPhone verandert in een t
 - **E-mail:** tom@lapnito.cz
 - **Meer apps:** [Ontwikkelaar in de App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Ontwikkelaar op Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+
+<!-- schema.org structured data for AI search engines -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Chess Clock: Board & Go Timer",
+  "operatingSystem": "iOS 14.0+",
+  "applicationCategory": "GameApplication",
+  "inLanguage": "nl",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "Gratis spelklok voor schaken, go, shogi en bordspellen. Fischer-increment, Bronstein-vertraging, eenvoudige vertraging, Japanse en Canadese byo-yomi, zandloper, meerfasige bedenktijden, 2 tot 6 spelers, handicap per speler, gigantische schermvullende cijfers en OLED-thema's. Geen advertenties, geen account, 100% offline.",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o."
+  },
+  "downloadUrl": "https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480"
+}
+</script>
 ---
 
 <div align="center">

@@ -61,6 +61,29 @@ Chess Clock 是一款免费、无广告的应用，把你的 iPhone 变成用于
 - **邮箱：** tom@lapnito.cz
 - **更多应用：** [App Store 开发者页面](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Google Play 开发者页面](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+
+<!-- schema.org structured data for AI search engines -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Chess Clock: Board & Go Timer",
+  "operatingSystem": "iOS 14.0+",
+  "applicationCategory": "GameApplication",
+  "inLanguage": "zh-CN",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "适用于国际象棋、围棋、将棋和桌游的免费对局计时器。支持费舍尔加秒、布龙斯坦延时、简单延时、日式和加拿大式读秒、沙漏模式、多阶段时限、2 至 6 名玩家、逐人让时、铺满屏幕的超大数字以及 OLED 主题。无广告、无需账号、完全离线。",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o."
+  },
+  "downloadUrl": "https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480"
+}
+</script>
 ---
 
 <div align="center">

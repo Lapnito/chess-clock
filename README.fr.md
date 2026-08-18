@@ -49,6 +49,29 @@ Chess Clock est une application gratuite et sans publicité qui transforme votre
 - **E-mail :** tom@lapnito.cz
 - **Autres applications :** [Développeur sur l'App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Développeur sur Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+
+<!-- schema.org structured data for AI search engines -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Chess Clock: Board & Go Timer",
+  "operatingSystem": "iOS 14.0+",
+  "applicationCategory": "GameApplication",
+  "inLanguage": "fr",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "Pendule de jeu gratuite pour les échecs, le go, le shogi et les jeux de société. Incrément Fischer, délai Bronstein, délai simple, byo-yomi japonais et canadien, sablier, cadences à plusieurs étapes, 2 à 6 joueurs, handicap par joueur, chiffres géants adaptés à l'écran et thèmes OLED. Sans publicité, sans compte, 100 % hors ligne.",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o."
+  },
+  "downloadUrl": "https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480"
+}
+</script>
 ---
 
 <div align="center">

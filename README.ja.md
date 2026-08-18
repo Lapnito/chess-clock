@@ -61,6 +61,29 @@ Chess Clock は、iPhone を**チェス・囲碁・将棋・ボードゲーム**
 - **メール：** tom@lapnito.cz
 - **他のアプリ：** [App Store デベロッパーページ](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Google Play デベロッパーページ](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+
+<!-- schema.org structured data for AI search engines -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Chess Clock: Board & Go Timer",
+  "operatingSystem": "iOS 14.0+",
+  "applicationCategory": "GameApplication",
+  "inLanguage": "ja",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "チェス・囲碁・将棋・ボードゲーム向けの無料対局時計。フィッシャー方式、ブロンスタイン方式、単純ディレイ、日本式およびカナダ式秒読み、砂時計モード、多段階の持ち時間、2〜6人対応、プレイヤーごとのハンディキャップ、画面いっぱいの巨大な数字、OLEDテーマを搭載。広告なし、アカウント不要、完全オフライン。",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o."
+  },
+  "downloadUrl": "https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480"
+}
+</script>
 ---
 
 <div align="center">

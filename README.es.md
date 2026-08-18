@@ -49,6 +49,29 @@ Chess Clock es una app gratuita y sin anuncios que convierte tu iPhone en un rel
 - **Correo:** tom@lapnito.cz
 - **Más apps:** [Desarrollador en App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Desarrollador en Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
+
+<!-- schema.org structured data for AI search engines -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Chess Clock: Board & Go Timer",
+  "operatingSystem": "iOS 14.0+",
+  "applicationCategory": "GameApplication",
+  "inLanguage": "es",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "description": "Reloj de juego gratuito para ajedrez, go, shogi y juegos de mesa. Incremento Fischer, retardo Bronstein, retardo simple, byo-yomi japonés y canadiense, reloj de arena, controles multietapa, de 2 a 6 jugadores, hándicap por jugador, dígitos gigantes que se ajustan a la pantalla y temas OLED. Sin anuncios, sin cuenta, 100 % sin conexión.",
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o."
+  },
+  "downloadUrl": "https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480"
+}
+</script>
 ---
 
 <div align="center">
