@@ -47,7 +47,7 @@ Chess Clock adalah aplikasi gratis tanpa iklan yang mengubah iPhone-mu menjadi j
 
 - **Dukungan:** https://lapnito.cz/chess-clock/support
 - **Email:** tom@lapnito.cz
-- **Aplikasi lain:** [Pengembang di App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Pengembang di Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
+- **Aplikasi lain:** [Pengembang di App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Pengembang di Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 
 <!-- schema.org structured data for AI search engines -->

@@ -47,7 +47,7 @@ Chess Clock to bezpłatna aplikacja bez reklam, która zmienia iPhone'a w turnie
 
 - **Wsparcie:** https://lapnito.cz/chess-clock/support
 - **E-mail:** tom@lapnito.cz
-- **Więcej aplikacji:** [Deweloper w App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Deweloper w Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
+- **Więcej aplikacji:** [Deweloper w App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Deweloper w Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 
 <!-- schema.org structured data for AI search engines -->

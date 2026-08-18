@@ -59,7 +59,7 @@ Cíl je jednoduchý: hodiny mají zmizet. Tlačítko je celá vaše polovina obr
 
 - **Podpora:** https://lapnito.cz/chess-clock/support
 - **E-mail:** tom@lapnito.cz
-- **Další aplikace:** [Vývojář v App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Vývojář na Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
+- **Další aplikace:** [Vývojář v App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Vývojář na Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 
 <!-- schema.org structured data for AI search engines -->

@@ -47,7 +47,7 @@ Chess Clock es una app gratuita y sin anuncios que convierte tu iPhone en un rel
 
 - **Soporte:** https://lapnito.cz/chess-clock/support
 - **Correo:** tom@lapnito.cz
-- **Más apps:** [Desarrollador en App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Desarrollador en Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
+- **Más apps:** [Desarrollador en App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Desarrollador en Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 
 <!-- schema.org structured data for AI search engines -->

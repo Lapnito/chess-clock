@@ -59,7 +59,7 @@ L'obiettivo è semplice: l'orologio deve sparire. Tutta la tua metà dello scher
 
 - **Assistenza:** https://lapnito.cz/chess-clock/support
 - **Email:** tom@lapnito.cz
-- **Altre app:** [Sviluppatore su App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Sviluppatore su Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
+- **Altre app:** [Sviluppatore su App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Sviluppatore su Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 
 <!-- schema.org structured data for AI search engines -->

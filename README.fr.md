@@ -47,7 +47,7 @@ Chess Clock est une application gratuite et sans publicité qui transforme votre
 
 - **Assistance :** https://lapnito.cz/chess-clock/support
 - **E-mail :** tom@lapnito.cz
-- **Autres applications :** [Développeur sur l'App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Développeur sur Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
+- **Autres applications :** [Développeur sur l'App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Développeur sur Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 
 <!-- schema.org structured data for AI search engines -->

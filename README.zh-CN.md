@@ -59,7 +59,7 @@ Chess Clock 是一款免费、无广告的应用，把你的 iPhone 变成用于
 
 - **支持：** https://lapnito.cz/chess-clock/support
 - **邮箱：** tom@lapnito.cz
-- **更多应用：** [App Store 开发者页面](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Google Play 开发者页面](https://play.google.com/store/apps/dev?id=8923575656207320763)
+- **更多应用：** [App Store 开发者页面](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Google Play 开发者页面](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 
 <!-- schema.org structured data for AI search engines -->

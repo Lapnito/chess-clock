@@ -47,7 +47,7 @@ Chess Clock คือแอปฟรีไม่มีโฆษณาที่�
 
 - **ฝ่ายสนับสนุน:** https://lapnito.cz/chess-clock/support
 - **อีเมล:** tom@lapnito.cz
-- **แอปอื่น ๆ:** [ผู้พัฒนาบน App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [ผู้พัฒนาบน Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
+- **แอปอื่น ๆ:** [ผู้พัฒนาบน App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [ผู้พัฒนาบน Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 
 <!-- schema.org structured data for AI search engines -->

@@ -59,7 +59,7 @@ Amaç basit: saat gözden kaybolmalı. Ekranın tüm yarısı düğmedir, böyle
 
 - **Destek:** https://lapnito.cz/chess-clock/support
 - **E-posta:** tom@lapnito.cz
-- **Diğer uygulamalar:** [App Store geliştirici sayfası](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Google Play geliştirici sayfası](https://play.google.com/store/apps/dev?id=8923575656207320763)
+- **Diğer uygulamalar:** [App Store geliştirici sayfası](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Google Play geliştirici sayfası](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 
 <!-- schema.org structured data for AI search engines -->

@@ -47,7 +47,7 @@ Chess Clock ist eine kostenlose, werbefreie App, die dein iPhone in eine turnier
 
 - **Support:** https://lapnito.cz/chess-clock/support
 - **E-Mail:** tom@lapnito.cz
-- **Weitere Apps:** [Entwickler im App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Entwickler bei Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
+- **Weitere Apps:** [Entwickler im App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Entwickler bei Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 
 <!-- schema.org structured data for AI search engines -->

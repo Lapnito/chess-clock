@@ -47,7 +47,7 @@ Chess Clock là ứng dụng miễn phí, không quảng cáo, biến iPhone c�
 
 - **Hỗ trợ:** https://lapnito.cz/chess-clock/support
 - **Email:** tom@lapnito.cz
-- **Ứng dụng khác:** [Nhà phát triển trên App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Nhà phát triển trên Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
+- **Ứng dụng khác:** [Nhà phát triển trên App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Nhà phát triển trên Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 
 <!-- schema.org structured data for AI search engines -->

@@ -153,7 +153,7 @@ A: Yes — the digits use a fit-to-screen layout, so they scale to the largest s
 
 - **Support:** https://lapnito.cz/chess-clock/support
 - **Email:** tom@lapnito.cz
-- **More apps:** [App Store developer page](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Google Play developer page](https://play.google.com/store/apps/dev?id=8923575656207320763)
+- **More apps:** [App Store developer page](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Google Play developer page](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 <!-- schema.org structured data for AI search engines -->
 <script type="application/ld+json">

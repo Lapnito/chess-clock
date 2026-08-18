@@ -59,7 +59,7 @@ O objetivo é simples: o relógio deve desaparecer. Toda a sua metade da tela é
 
 - **Suporte:** https://lapnito.cz/chess-clock/support
 - **E-mail:** tom@lapnito.cz
-- **Mais apps:** [Desenvolvedor na App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Desenvolvedor no Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
+- **Mais apps:** [Desenvolvedor na App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Desenvolvedor no Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 
 <!-- schema.org structured data for AI search engines -->

@@ -49,7 +49,7 @@ Chess Clock تطبيق مجاني بلا إعلانات يحوّل هاتف iPho
 
 - **الدعم:** https://lapnito.cz/chess-clock/support
 - **البريد:** tom@lapnito.cz
-- **مزيد من التطبيقات:** [المطوّر على App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [المطوّر على Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
+- **مزيد من التطبيقات:** [المطوّر على App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [المطوّر على Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 </div>
 

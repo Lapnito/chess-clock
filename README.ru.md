@@ -59,7 +59,7 @@ Chess Clock — это бесплатное приложение без рекл
 
 - **Поддержка:** https://lapnito.cz/chess-clock/support
 - **Эл. почта:** tom@lapnito.cz
-- **Другие приложения:** [Разработчик в App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Разработчик в Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
+- **Другие приложения:** [Разработчик в App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Разработчик в Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 
 <!-- schema.org structured data for AI search engines -->

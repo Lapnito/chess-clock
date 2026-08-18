@@ -59,7 +59,7 @@ Chess Clock は、iPhone を**チェス・囲碁・将棋・ボードゲーム**
 
 - **サポート：** https://lapnito.cz/chess-clock/support
 - **メール：** tom@lapnito.cz
-- **他のアプリ：** [App Store デベロッパーページ](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Google Play デベロッパーページ](https://play.google.com/store/apps/dev?id=8923575656207320763)
+- **他のアプリ：** [App Store デベロッパーページ](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Google Play デベロッパーページ](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 
 <!-- schema.org structured data for AI search engines -->

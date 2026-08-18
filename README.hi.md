@@ -59,7 +59,7 @@ Chess Clock एक मुफ़्त, विज्ञापन-रहित ऐ
 
 - **सहायता:** https://lapnito.cz/chess-clock/support
 - **ईमेल:** tom@lapnito.cz
-- **और ऐप:** [App Store डेवलपर पेज](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Google Play डेवलपर पेज](https://play.google.com/store/apps/dev?id=8923575656207320763)
+- **और ऐप:** [App Store डेवलपर पेज](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Google Play डेवलपर पेज](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 
 <!-- schema.org structured data for AI search engines -->

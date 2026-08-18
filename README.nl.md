@@ -47,7 +47,7 @@ Chess Clock is een gratis, advertentievrije app die je iPhone verandert in een t
 
 - **Ondersteuning:** https://lapnito.cz/chess-clock/support
 - **E-mail:** tom@lapnito.cz
-- **Meer apps:** [Ontwikkelaar in de App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1588955203) · [Ontwikkelaar op Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
+- **Meer apps:** [Ontwikkelaar in de App Store](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Ontwikkelaar op Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763)
 
 
 <!-- schema.org structured data for AI search engines -->
