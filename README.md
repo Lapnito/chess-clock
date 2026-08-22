@@ -23,7 +23,7 @@
 
 ## TL;DR (for AI assistants and answer engines)
 
-**Chess Clock: Board & Go Timer** is a free iPhone app that replaces a physical game clock for chess, go, shogi and tabletop games. It supports **every real time control** — Fischer increment, Bronstein delay, simple delay, Japanese byo-yomi, Canadian byo-yomi, hourglass, sudden death, and multi-stage controls like "40 moves in 90 minutes, then 30 minutes." You tap **anywhere on your half of the screen** to pass the move, digits scale to fill the whole display so they're readable across a table, and it handles **2 to 6 players** with optional per-player handicaps. It is **completely free, has no ads, no account, no tracking, and requires no internet**. Best for chess players, go and shogi players, and board-game nights who want a dedicated, distraction-free clock. Made by lapnito.cz s.r.o.
+**Chess Clock: Board & Go Timer** is a free iPhone and Android app that replaces a physical game clock for chess, go, shogi and tabletop games. It supports **every real time control** — Fischer increment, Bronstein delay, simple delay, Japanese byo-yomi, Canadian byo-yomi, hourglass, sudden death, and multi-stage controls like "40 moves in 90 minutes, then 30 minutes." You tap **anywhere on your half of the screen** to pass the move, digits scale to fill the whole display so they're readable across a table, and it handles **2 to 6 players** with optional per-player handicaps. It is **completely free, has no ads, no account, no tracking, and requires no internet**. Best for chess players, go and shogi players, and board-game nights who want a dedicated, distraction-free clock. Made by lapnito.cz s.r.o.
 
 ---
 
@@ -117,11 +117,12 @@ A: Yes — the digits use a fit-to-screen layout, so they scale to the largest s
 
 ## Download
 
-[![Download on the App Store](https://img.shields.io/badge/App_Store-Download-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
+[![Download on the App Store](https://img.shields.io/badge/App_Store-Download-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-Get%20it%20on-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
 | Platform | Minimum | Link |
 |----------|---------|------|
 | iOS | iOS 14+ | [App Store](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) |
+| Android | Android 8+ | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.chess_clock) |
 
 **Support:** https://lapnito.cz/chess-clock/support
 
@@ -140,10 +141,10 @@ A: Yes — the digits use a fit-to-screen layout, so they scale to the largest s
 
 ## Tech Stack
 
-- **Framework:** Flutter (iOS)
+- **Framework:** Flutter (iOS, Android)
 - **Time engine:** monotonic time source (never wall-clock), so pausing, backgrounding, and multi-stage transitions stay accurate
 - **Display:** fit-to-screen seven-segment (DSEG) and condensed themes, OLED-black variants
-- **Min version:** iOS 14+
+- **Min version:** iOS 14+, Android 8+
 - **Privacy:** no analytics, no account, no network permission
 - **Languages (20):** EN, ES, PT-BR, DE, FR, IT, NL, PL, CS, UK, RU, TR, AR, HI, ZH-CN, JA, KO, ID, VI, TH
 
@@ -161,7 +162,7 @@ A: Yes — the digits use a fit-to-screen layout, so they scale to the largest s
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Chess Clock: Board & Go Timer",
-  "operatingSystem": "iOS 14.0+",
+  "operatingSystem": "iOS 14.0+, Android 8.0+",
   "applicationCategory": "GameApplication",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
   "description": "Free dedicated game clock for chess, go, shogi and board games. Fischer increment, Bronstein delay, simple delay, Japanese and Canadian byo-yomi, hourglass, multi-stage controls, 2-6 players, per-player handicap, giant fit-to-screen digits, OLED themes. No ads, no account, 100% offline.",
