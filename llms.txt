@@ -1,0 +1,13 @@
+# Chess Clock: Board & Go Timer
+
+> Free offline game clock by lapnito.cz s.r.o. for chess, go, shogi and board games; two to six players, common increment and delay modes, byo-yomi, hourglass and custom stages.
+
+## Documentation
+
+- [Overview](docs/en/index.md): Product scope and documentation map.
+- [Facts](docs/en/facts.md): Verified store versions, identifiers and availability.
+- [Time controls](docs/en/features/time-controls.md): Supported timing systems and limits.
+- [Start a game](docs/en/guides/start-a-game.md): Basic setup and play flow.
+- [Privacy](docs/en/help/privacy.md): Local storage, network behaviour and external actions.
+- [Physical clock comparison](docs/en/comparisons/physical-clock.md): When an app or hardware is appropriate.
+- [Languages](docs/LANGUAGES.md): Fifty localized listing pages.

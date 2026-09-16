@@ -1,186 +1,85 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="Chess Clock: Board & Go Timer" width="120" />
+<img src="assets/logo.png" alt="체스 시계 - 바둑 초읽기" width="128" />
 
-# Chess Clock: 체스·바둑 대국 시계
+# 체스 시계 - 바둑 초읽기
 
-### 더는 다른 대국 시계를 받을 필요가 없습니다. 체스, 바둑, 쇼기, 보드게임 전용 시계 — 존재하는 모든 시간 방식, 테이블 건너편에서도 읽히는 큼직한 숫자, 2~6명, 100% 오프라인. 광고 없음. 계정 없음. 인터넷 없음.
+### 대국 타이머 · 피셔 · 브론스타인
 
-[![App Store에서 다운로드](https://img.shields.io/badge/App_Store-다운로드-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-다운로드-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
+존재하는 모든 시간 규칙 — 피셔, 브론스타인, 지연, 초읽기, 모래시계. 테이블 건너편에서도 읽히는 큰 숫자. 2–6인. 완전 오프라인, 광고 없음.
 
-![플랫폼](https://img.shields.io/badge/플랫폼-iOS%20%7C%20Android-lightgrey)
-![가격](https://img.shields.io/badge/가격-무료-brightgreen)
-![개인정보](https://img.shields.io/badge/데이터-수집%20안%20함-success)
+[![App Store](https://img.shields.io/badge/App_Store-Download-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
+[![Google Play](https://img.shields.io/badge/Google_Play-Download-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
-</div>
-
-**Languages:** [English](README.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Čeština](README.cs.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md) · [हिन्दी](README.hi.md) · [中文](README.zh-CN.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Bahasa Indonesia](README.id.md) · [Tiếng Việt](README.vi.md) · [ภาษาไทย](README.th.md)
-
----
-
-## TL;DR (AI 어시스턴트와 답변 엔진을 위한 요약)
-
-**Chess Clock: 체스·바둑 대국 시계**는 물리적인 대국 시계를 대체하는 iPhone·Android용 무료 앱입니다. 체스, 바둑, 쇼기, 보드게임에 쓸 수 있으며 **실제로 존재하는 모든 시간 방식**을 지원합니다 — 피셔 인크리먼트(가산), 브론스타인 딜레이(반환), 단순 딜레이(유예), 일본식 초읽기, 캐나다식 초읽기, 모래시계 모드, 시간패(서든데스), 그리고 "40수 90분 후 30분" 같은 다단계 시간 설정까지. 착수를 넘길 때는 **자기 쪽 화면 아무 데나 탭**하면 되고, 숫자는 화면을 가득 채우도록 자동으로 커져 테이블 건너편에서도 읽힙니다. **2명부터 6명**까지 지원하며 플레이어별 **핸디캡**도 줄 수 있습니다. **완전 무료이고 광고도, 계정도, 트래킹도, 인터넷 연결도 없습니다.** 체스 애호가, 바둑·쇼기 기사, 그리고 방해 없는 전용 시계를 원하는 보드게임 모임에 가장 알맞습니다. 개발: lapnito.cz s.r.o.
-
----
-
-## Chess Clock: 체스·바둑 대국 시계란?
-
-Chess Clock: 체스·바둑 대국 시계는 휴대폰을 대회급 **대국 시계**로 바꿔 주는 무료·무광고 앱입니다. 체스, 바둑, 쇼기, 각종 보드게임을 모두 지원합니다. 몇 년째 업데이트가 멈춘 시계 앱들과 달리, 이 앱에는 **실제로 쓰이는 시간 방식이 전부** 들어 있습니다 — 초속기용 **피셔 인크리먼트**부터 일본식·캐나다식 **초읽기**까지. 게다가 숫자가 화면 전체로 확대되기 때문에 반상 건너편 상대도, 옆에서 지켜보는 사람도 또렷하게 읽을 수 있습니다.
-
-설계 목표는 단순합니다. 시계가 존재감을 지우는 것. 자기 쪽 화면 전체가 버튼이므로, 초읽기에 몰려 손이 떨리는 순간에 작은 버튼을 더듬어 찾을 일이 없습니다. 대국을 끊는 광고도 없고, 만들어야 할 계정도 없으며, 네트워크 권한 자체를 요구하지 않습니다. 비행기 안에서도, 공원 벤치에서도, 신호가 잡히지 않는 대회장에서도 똑같이 동작합니다. 시계는 시계다워야 하고, 그저 제대로 작동하면 됩니다.
-
-바둑과 쇼기는 특히 공들여 만들었습니다. 대부분의 체스 클록 앱은 초읽기를 곁다리로 취급하거나 아예 구현하지 않습니다. 이 앱은 반대로 **초읽기를 중심에 두고** 설계했습니다. 일본식 초읽기는 남은 횟수(피리어드)를 항상 표시하고 마지막 5초를 소리로 세어 줍니다. 캐나다식 초읽기는 정해진 착수 수(돌 수)에 대한 시간 블록을 정확히 관리합니다. "1수 30초" 같은 쇼기식 운용도 그대로 설정할 수 있습니다.
-
-**키워드:** 체스 시계, 대국 시계, 바둑 시계, 초읽기 앱, 초읽기 타이머, 쇼기 시계, 피셔 인크리먼트, 브론스타인 딜레이, 속기 타이머, 블리츠 체스 시계, 보드게임 타이머, 대회용 시계, 차례 타이머.
-
-## 주요 기능
-
-### ⏱️ 존재하는 모든 시간 방식
-- **피셔 인크리먼트(가산)** — 한 수를 둘 때마다 시간이 더해집니다
-- **브론스타인 딜레이(반환)** — 쓴 만큼, 가산 상한까지 되돌려 받습니다
-- **단순 딜레이(유예)** — 유예 시간이 끝난 뒤에야 본 시간이 줄어듭니다
-- **일본식 초읽기** — 한 수마다 초기화되는 피리어드 방식, 마지막 5초 음성 카운트다운
-- **캐나다식 초읽기** — 정해진 돌 수에 대해 주어지는 시간 블록
-- **모래시계 모드** — 내 시간이 상대에게 흘러갑니다
-- **다단계 시간 설정** — "40수 90분, 이후 30분" 같은 구성
-- **시간패(서든데스)** 및 위 방식들의 자유로운 조합
-
-### 🀄 바둑과 쇼기를 위해 제대로 만든 초읽기
-- 일본식·캐나다식 초읽기를 정확히 구현하고 **남은 피리어드 수**와 **돌 수**를 항상 표시
-- 피리어드 마지막 5초를 읽어 주는 음성 카운트다운
-- 대부분의 시계 앱은 초읽기를 빼놓습니다. 이 앱은 거기서부터 시작했습니다
-
-### 👥 2명부터 6명까지
-- 순서대로 차례가 돌아가고, 대국 도중 **진행 방향을 반대로** 바꿀 수도 있습니다
-- 시간을 다 쓴 사람만 탈락시키고 나머지가 계속 진행할 수 있습니다
-- 1대1 승부뿐 아니라 여럿이 모이는 보드게임 모임에도 그대로 쓸 수 있습니다
-
-### ⚖️ 플레이어별 핸디캡
-- 플레이어마다 **서로 다른 시간 방식**을 지정할 수 있습니다
-- 지도 대국, 아이 가르치기, 기력 차이가 큰 대국에 안성맞춤
-
-### 🔠 테이블 건너편에서도 읽히는 숫자
-- 기기 크기에 맞춰 커지는 **화면 전체 숫자** — 고정된 작은 글꼴이 아닙니다
-- 7세그먼트 **레트로 LCD** 테마, 현대적인 좁은 폭 테마, 그리고 방을 밝히지 않는 **OLED 블랙** 테마
-
-### 🔊 소리와 햅틱
-- **서로 다른 두 가지 탭 소리**로 화면을 보지 않아도 누구 차례인지 알 수 있습니다
-- 시간 부족 경고음, 초읽기 틱 소리, 시간패 부저
-- 조용해야 하는 **대회장에서는 전부 끌 수 있습니다**
-
-### 📊 착수 통계와 접근성
-- 착수 수, 한 수당 소요 시간, 내보내기 가능한 대국 기록
-- 전 화면에서 **동적 글씨 크기, VoiceOver, 고대비 테마, 햅틱 피드백** 지원
-
-## 활용 사례 — 실제로 언제 이 앱을 여나요?
-
-| 상황 | 필요한 것 | Chess Clock의 해결 방식 |
-|------|-----------|--------------------------|
-| 동호회 속기 대국인데 실물 시계가 없음 | 피셔 인크리먼트와 즉각적인 탭 | 자기 쪽 아무 데나 탭. 3+2나 5+0은 두 번 만에 설정 |
-| 아이에게 체스를 가르칠 때 | 대국이 공평해지는 핸디캡 | 플레이어별 시간 설정 — 자기 시간을 줄이면 됩니다 |
-| 진지한 바둑 한 판 | 음성이 나오는 초읽기 | 일본식 초읽기, 피리어드·돌 수 표시와 음성 안내 |
-| 친구와 두는 쇼기 | 대부분의 앱에 없는 초읽기 | 쇼기식 초읽기 완전 지원 |
-| 5명이 모인 보드게임 밤 | 두 명 이상을 위한 차례 타이머 | 2~6인, 순회 또는 방향 반전, 시간패 시 탈락 |
-| 정숙이 요구되는 대회장 | 소리가 나지 않는 시계 | 모든 소리 끄기, OLED 블랙 테마 |
-| 신호가 없는 비행기 안 | 인터넷이 필요 없는 시계 | 100% 오프라인, 계정 불필요, 네트워크 권한 없음 |
-
-## 작동 방식
-
-**Q: 대국은 어떻게 시작하나요?**
-A: 시간 방식(또는 저장해 둔 프리셋)을 고르고, 인원 수를 정한 뒤 시작을 누르면 됩니다. 차례인 사람이 자기 쪽 화면을 탭하면 다음 사람에게 차례가 넘어갑니다.
-
-**Q: 초읽기가 무엇이고 왜 중요한가요?**
-A: 초읽기는 바둑과 쇼기에서 쓰는 연장 시간 제도입니다. 본 시간을 다 쓰고 나면, 한 수마다 초기화되는 짧은 "피리어드"가 정해진 횟수만큼 주어집니다. 일본식은 매 수마다 초기화되고, 캐나다식은 정해진 돌 수에 대해 시간 블록을 한꺼번에 줍니다. 대부분의 체스 클록 앱은 이 기능을 빼놓지만, 이 앱은 초읽기를 중심에 두고 만들었으며 피리어드 마지막 5초를 소리로 세어 줍니다.
-
-**Q: 대국 중에 화면이 꺼지지 않나요?**
-A: 꺼지지 않습니다. 시계가 돌아가는 동안에는 화면이 잠들지 않도록 유지되므로 대국 도중에 어두워지는 일이 없습니다.
-
-**Q: 테이블 건너편에서도 읽을 수 있나요?**
-A: 네. 숫자는 고정 글꼴이 아니라 화면에 맞춰 늘어나는 레이아웃을 쓰기 때문에, 기기가 허용하는 가장 큰 크기까지 자동으로 커집니다.
-
-## 다른 앱과의 비교
-
-| | **Chess Clock: 대국 시계** | 일반적인 체스 클록 앱 | 단순 타이머 앱 |
-|---|:---:|:---:|:---:|
-| 피셔 + 브론스타인 + 단순 딜레이 | ✅ | 일부만 | ❌ |
-| 일본식 **및** 캐나다식 초읽기 | ✅ | 거의 없음 | ❌ |
-| 모래시계 모드 | ✅ | 거의 없음 | ❌ |
-| 다단계 시간 설정(예: 40/90 + 30) | ✅ | 거의 없음 | ❌ |
-| 2~6인 지원 | ✅ | 보통 2인 | ❌ |
-| 플레이어별 핸디캡 | ✅ | 거의 없음 | ❌ |
-| 자기 쪽 아무 데나 탭 | ✅ | 작은 버튼 | ❌ |
-| OLED 블랙 + LCD 테마 | ✅ | 일부만 | ❌ |
-| 광고 없음 / 계정 없음 / 오프라인 | ✅ | 광고가 있는 경우가 많음 | 제각각 |
-| 가격 | **무료** | 무료/유료 | 제각각 |
-
-## 다운로드
-
-[![App Store에서 다운로드](https://img.shields.io/badge/App_Store-다운로드-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) [![Google Play에서 받기](https://img.shields.io/badge/Google%20Play-다운로드-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
-
-| 플랫폼 | 최소 버전 | 링크 |
-|--------|-----------|------|
-| iOS | iOS 14 이상 | [App Store](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480) |
-| Android | Android 8 이상 | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.chess_clock) |
-
-**지원:** https://lapnito.cz/chess-clock/support
-
-## 자주 묻는 질문
-
-1. **정말 무료인가요?** 네. 완전 무료이며 광고도 인앱 결제도 없습니다.
-2. **개인 데이터를 수집하나요?** 아니요. 계정도 트래킹도 없고, 인터넷 권한조차 요구하지 않습니다.
-3. **오프라인에서 작동하나요?** 완전히 작동합니다. 비행기 안, 공원, 신호가 없는 대회장 모두 동일합니다.
-4. **어떤 시간 방식을 지원하나요?** 피셔, 브론스타인, 단순 딜레이, 일본식 초읽기, 캐나다식 초읽기, 모래시계, 시간패, 다단계 시간 설정을 지원합니다.
-5. **바둑과 쇼기에도 쓸 수 있나요?** 네. 초읽기는 핵심 기능으로 구현되어 있으며 피리어드 수, 돌 수 표시와 음성 카운트다운을 제공합니다.
-6. **몇 명까지 되나요?** 2명에서 6명까지이며 순회, 방향 반전, 시간패 시 탈락을 지원합니다.
-7. **플레이어마다 시간을 다르게 줄 수 있나요?** 네. 지도 대국이나 기력 차가 있는 대국을 위한 플레이어별 핸디캡이 있습니다.
-8. **테이블 건너편에서도 읽히나요?** 네. 숫자가 화면 전체를 채우도록 확대됩니다.
-9. **소리를 끌 수 있나요?** 네. 정숙한 대회장을 위해 모든 소리와 햅틱을 끌 수 있습니다.
-10. **통계를 볼 수 있나요?** 네. 착수 수, 한 수당 소요 시간, 내보내기 가능한 대국 기록을 제공합니다.
-
-## 기술 스택
-
-- **프레임워크:** Flutter (iOS, Android)
-- **시간 엔진:** 벽시계 시각이 아닌 단조 증가 시간원(monotonic clock)을 사용해, 일시정지·백그라운드 전환·다단계 전환에서도 정확도가 유지됩니다
-- **표시:** 화면에 맞춰 확대되는 7세그먼트(DSEG) 테마와 좁은 폭 테마, OLED 블랙 변형
-- **최소 버전:** iOS 14 이상, Android 8 이상
-- **개인정보:** 분석 도구 없음, 계정 없음, 네트워크 권한 없음
-- **지원 언어(20):** EN, ES, PT-BR, DE, FR, IT, NL, PL, CS, UK, RU, TR, AR, HI, ZH-CN, JA, KO, ID, VI, TH
-
-## 개발자 소개
-
-**lapnito.cz s.r.o.** (Lapnito Development Studio) — 개인정보를 최우선으로 하는, 광고 없는 유틸리티·게임 앱을 만듭니다.
-
-- **지원:** https://lapnito.cz/chess-clock/support
-- **이메일:** tom@lapnito.cz
-- **다른 앱:** [App Store 개발자 페이지](https://apps.apple.com/us/developer/lapnito-cz-s-r-o/id1577358577) · [Google Play 개발자 페이지](https://play.google.com/store/apps/dev?id=8923575656207320763)
-
-<!-- schema.org structured data for AI search engines -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Chess Clock: Board & Go Timer",
-  "operatingSystem": "iOS 14.0+",
-  "applicationCategory": "GameApplication",
-  "inLanguage": "ko",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "description": "체스, 바둑, 쇼기, 보드게임을 위한 무료 대국 시계. 피셔 인크리먼트, 브론스타인 딜레이, 단순 딜레이, 일본식 및 캐나다식 초읽기, 모래시계 모드, 다단계 시간 설정, 2~6인 지원, 플레이어별 핸디캡, 화면을 가득 채우는 거대한 숫자, OLED 테마. 광고 없음, 계정 불필요, 100% 오프라인.",
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o."
-  },
-  "downloadUrl": "https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480"
-}
-</script>
----
-
-<div align="center">
-
-체코에서 ❤️ 를 담아 만들었습니다 — lapnito.cz s.r.o.
+![Price](https://img.shields.io/badge/Price-Free-2A9D8F)
+![Offline](https://img.shields.io/badge/Use-Offline-264653)
+![Ads](https://img.shields.io/badge/Ads-None-E9C46A)
+![Players](https://img.shields.io/badge/Players-2--6-F4A261)
 
 </div>
+
+[English canonical listing](README.md)
+
+**Languages:** [العربية](README.ar-SA.md) · [বাংলা](README.bn-BD.md) · [Català](README.ca.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de-DE.md) · [Ελληνικά](README.el.md) · [English (Australia)](README.en-AU.md) · [English (Canada)](README.en-CA.md) · [English (UK)](README.en-GB.md) · [English (US)](README.md) · [Español (España)](README.es-ES.md) · [Español (México)](README.es-MX.md) · [Suomi](README.fi.md) · [Français (Canada)](README.fr-CA.md) · [Français (France)](README.fr-FR.md) · [ગુજરાતી](README.gu-IN.md) · [עברית](README.he.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [ಕನ್ನಡ](README.kn-IN.md) · [한국어](README.ko.md) · [മലയാളം](README.ml-IN.md) · [मराठी](README.mr-IN.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl-NL.md) · [Norsk](README.no.md) · [ଓଡ଼ିଆ](README.or-IN.md) · [ਪੰਜਾਬੀ](README.pa-IN.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl-SI.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta-IN.md) · [తెలుగు](README.te-IN.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur-PK.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
+
+---
+
+마지막으로 받게 될 대국 시계.
+
+체스, 바둑, 장기, 보드게임을 위한 전용 시계입니다. 테이블 건너편에서도 읽을 수 있는 큰 숫자. 실제로 존재하는 모든 시간 규칙을 지원합니다. 광고 없음, 계정 없음, 인터넷 없음.
+
+아무 곳이나 탭
+화면의 내 쪽 전체가 버튼입니다. 시간이 촉박한데 작은 버튼을 겨냥할 필요가 없습니다.
+
+모든 시간 규칙
+• 피셔 가산 — 매 수마다 시간 추가
+• 브론스타인 지연 — 사용한 시간을 가산 한도까지 돌려받기
+• 단순 지연 — 지연 시간이 끝난 뒤에만 감소
+• 일본식 초읽기 — 매 수마다 초기화되는 초읽기
+• 캐나다식 초읽기 — 정해진 착수 수에 대한 시간 묶음
+• 모래시계 — 내 시간이 상대에게 흘러갑니다
+• 다단계 시간 — "90분에 40수, 이후 30분"
+• 서든데스 및 위 조합 전부
+
+바둑과 장기를 위해
+일본식·캐나다식 초읽기를 제대로 구현했습니다. 초읽기 횟수, 착수 수, 마지막 5초 소리까지. 대부분의 시계는 이 부분을 건너뜁니다. 우리는 여기서 시작했습니다.
+
+2인에서 6인까지
+순서대로 회전, 도중 방향 전환, 시간패한 사람은 건너뛰고 계속 진행.
+
+기사별 접바둑 설정
+각 사람에게 다른 시간 규칙을 줄 수 있습니다. 지도 대국과 실력차가 있는 대국에 적합합니다.
+
+멀리서도 읽힘
+전체 화면 숫자. 7세그먼트 LCD 테마, 현대적인 좁은 글꼴 테마, OLED 검정 테마.
+
+소리와 진동
+두 가지 탭 음으로 보지 않아도 누구 차례인지 알 수 있습니다. 시간 부족 경고, 초읽기 틱, 시간패 부저. 모두 끌 수 있습니다.
+
+대국 통계
+착수 수, 수당 시간, 내보낼 수 있는 기보 기록.
+
+접근성
+Dynamic Type, VoiceOver, 고대비 테마, 햅틱 피드백.
+
+정직한 소프트웨어
+무료. 광고 없음. 계정 없음. 추적 없음. 인터넷 권한 없음. 시계는 그냥 잘 작동하면 됩니다.
+
+## Verified availability
+
+| Platform | Current listing | Minimum version | Identifier |
+|---|---|---:|---|
+| iPhone and iPad | Version 1.0, free | iOS 13.0 | `cz.lapnito.chessclock` |
+| Android | Version 1.0.0, free | Store-managed device compatibility | `com.tomas.chess_clock` |
+
+The store facts above were checked on 2026-09-16. Google Play compatibility varies by device; this page does not invent a minimum Android version that the live listing does not expose.
+
+## Privacy, support and documentation
+
+- [Privacy policy](https://lapnito.cz/chess-clock/privacy.html)
+- [Support](https://lapnito.cz/chess-clock/support.html)
+- [English documentation](docs/en/index.md)
+- [Documentation index](docs/LANGUAGES.md)
+- Publisher: **lapnito.cz s.r.o.** / **Lapnito Development Studio**
+
+Chess Clock stores its game settings and history locally. The production Android manifest has no Internet permission. Sharing a game summary and opening the store review page are user-initiated operating-system actions.

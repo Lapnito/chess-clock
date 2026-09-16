@@ -1,0 +1,187 @@
+{
+  "app": "chess-clock",
+  "generated_at": "2026-09-16T14:44:39+00:00",
+  "store_snapshot": "chess_clock/github_docs/docs/_meta/store_snapshot.json",
+  "facts": {
+    "app_name_ios": {
+      "value": "Chess Clock: Board & Go Timer",
+      "source": "store:itunes-lookup#trackName",
+      "evidence": "https://itunes.apple.com/lookup?id=6791877480&country=us",
+      "verified_at": "2026-09-16T14:41:52+00:00"
+    },
+    "bundle_id_ios": {
+      "value": "cz.lapnito.chessclock",
+      "source": "store:itunes-lookup#bundleId",
+      "evidence": "https://itunes.apple.com/lookup?id=6791877480&country=us",
+      "verified_at": "2026-09-16T14:41:52+00:00"
+    },
+    "developer": {
+      "value": "lapnito.cz s.r.o.",
+      "source": "store:itunes-lookup#sellerName",
+      "evidence": "https://itunes.apple.com/lookup?id=6791877480&country=us",
+      "verified_at": "2026-09-16T14:41:52+00:00"
+    },
+    "version_ios": {
+      "value": "1.0",
+      "source": "store:itunes-lookup#version",
+      "evidence": "https://itunes.apple.com/lookup?id=6791877480&country=us",
+      "verified_at": "2026-09-16T14:41:52+00:00"
+    },
+    "released_ios": {
+      "value": "2026-07-20",
+      "source": "store:itunes-lookup#releaseDate",
+      "evidence": "https://itunes.apple.com/lookup?id=6791877480&country=us",
+      "verified_at": "2026-09-16T14:41:52+00:00"
+    },
+    "last_updated_ios": {
+      "value": "2026-07-20",
+      "source": "store:itunes-lookup#currentVersionReleaseDate",
+      "evidence": "https://itunes.apple.com/lookup?id=6791877480&country=us",
+      "verified_at": "2026-09-16T14:41:52+00:00"
+    },
+    "price": {
+      "value": "Free",
+      "source": "store:itunes-lookup#formattedPrice",
+      "evidence": "https://itunes.apple.com/lookup?id=6791877480&country=us",
+      "verified_at": "2026-09-16T14:41:52+00:00"
+    },
+    "minimum_ios": {
+      "value": "13.0",
+      "source": "store:itunes-lookup#minimumOsVersion",
+      "evidence": "https://itunes.apple.com/lookup?id=6791877480&country=us",
+      "verified_at": "2026-09-16T14:41:52+00:00"
+    },
+    "category": {
+      "value": "Games, Utilities, Board, Strategy",
+      "source": "store:itunes-lookup#genres",
+      "evidence": "https://itunes.apple.com/lookup?id=6791877480&country=us",
+      "verified_at": "2026-09-16T14:41:52+00:00"
+    },
+    "content_rating": {
+      "value": "4+",
+      "source": "store:itunes-lookup#trackContentRating",
+      "evidence": "https://itunes.apple.com/lookup?id=6791877480&country=us",
+      "verified_at": "2026-09-16T14:41:52+00:00"
+    },
+    "app_store_url": {
+      "value": "https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480",
+      "source": "store:itunes-lookup#trackViewUrl",
+      "evidence": "https://itunes.apple.com/lookup?id=6791877480&country=us",
+      "verified_at": "2026-09-16T14:41:52+00:00"
+    },
+    "download_size": {
+      "value": "25.0 MB",
+      "source": "store:itunes-lookup#fileSizeBytes",
+      "evidence": "https://itunes.apple.com/lookup?id=6791877480&country=us",
+      "verified_at": "2026-09-16T14:41:52+00:00"
+    },
+    "store_listing_languages": {
+      "value": "AR, BN, CA, HR, CS, DA, NL, EN, FI, FR, DE, EL, GU, HE, HI, HU, ID, IT, JA, KN, KO, MS, ML, MR, NB, OR, PL, PT, PA, RO, RU, ZH, SK, SL, ES, SV, TA, TE, TH, ZH, TR, UK, UR, VI",
+      "source": "store:itunes-lookup#languageCodesISO2A",
+      "evidence": "https://itunes.apple.com/lookup?id=6791877480&country=us",
+      "verified_at": "2026-09-16T14:41:52+00:00"
+    },
+    "play_store_url": {
+      "value": "https://play.google.com/store/apps/details?id=com.tomas.chess_clock&hl=en&gl=us",
+      "source": "store:play-html",
+      "evidence": "https://play.google.com/store/apps/details?id=com.tomas.chess_clock&hl=en&gl=us",
+      "verified_at": "2026-09-16T14:41:52+00:00",
+      "note": "Play HTML parsing is best-effort; version/date fields from it must be re-verified before being published as facts."
+    },
+    "what_it_is": {
+      "value": "A free offline game clock for chess, go, shogi and tabletop games.",
+      "source": "store:itunes-lookup#description",
+      "evidence": "https://itunes.apple.com/lookup?id=6791877480&country=us",
+      "hint": "One sentence: what the app is and who it is for."
+    },
+    "core_measurement": {
+      "value": "Counts each player's remaining time and records move timing for two to six players.",
+      "source": "code:lib/game;arb:app_en#gameMoveCount,partyPlayerCount",
+      "evidence": "lib/game and lib/l10n/arb/app_en.arb",
+      "hint": "What the app measures/does, in the app's own terms."
+    },
+    "offline": {
+      "value": "Core play works offline; the production Android manifest has no Internet permission.",
+      "source": "code:android/app/src/main/AndroidManifest.xml",
+      "evidence": "android/app/src/main/AndroidManifest.xml",
+      "hint": "Does it work offline? Any network use at all?"
+    },
+    "account_required": {
+      "value": "No account or sign-in is required.",
+      "source": "store:itunes-lookup#description",
+      "evidence": "https://itunes.apple.com/lookup?id=6791877480&country=us",
+      "hint": "Is an account or sign-in required?"
+    },
+    "ads_tracking": {
+      "value": "No ads, analytics SDK or advertising tracker is present in the production dependencies.",
+      "source": "code:pubspec.yaml;code:android/app/src/main/AndroidManifest.xml",
+      "evidence": "pubspec.yaml and production Android manifest",
+      "hint": "Ads, analytics, trackers — state plainly."
+    },
+    "data_storage": {
+      "value": "Settings, presets, player details and game history are stored locally with shared preferences.",
+      "source": "code:lib/settings;code:lib/history;dependency:shared_preferences",
+      "evidence": "lib/settings, lib/history and pubspec.yaml",
+      "hint": "What is stored, where, and what is never stored."
+    },
+    "export_formats": {
+      "value": "Game summaries are shared as text through the operating-system share sheet.",
+      "source": "arb:app_en#summaryExport;dependency:share_plus",
+      "evidence": "lib/l10n/arb/app_en.arb and pubspec.yaml",
+      "hint": "Which export formats exist."
+    },
+    "accuracy_limits": {
+      "value": "A mobile app clock is not certified tournament hardware; event rules may require a physical approved clock.",
+      "source": "code:app scope;editorial:documented limitation",
+      "evidence": "No certification claim exists in code or store metadata.",
+      "hint": "Honest accuracy statement and what it must not be used for."
+    },
+    "hardware_requirements": {
+      "value": "A compatible iOS or Android touch-screen device; no sensor permission is required for core play.",
+      "source": "code:Info.plist;code:AndroidManifest.xml",
+      "evidence": "ios/Runner/Info.plist and android/app/src/main/AndroidManifest.xml",
+      "hint": "Sensors/permissions required."
+    },
+    "known_limitations": {
+      "value": "No online multiplayer, cloud sync or automatic cross-device backup; hourglass mode is limited to two players.",
+      "source": "arb:app_en#presetEditorPlayersHourglassHint;code:no network service",
+      "evidence": "lib/l10n/arb/app_en.arb and production dependencies",
+      "hint": "What the app deliberately does NOT do."
+    }
+  },
+  "features": [
+    {
+      "id": "time-controls",
+      "name": "Configurable time controls",
+      "summary": "Sudden death, Fischer, Bronstein, simple delay, Japanese and Canadian byo-yomi, hourglass and multi-stage timing.",
+      "platforms": ["iOS", "Android"],
+      "tier": "free",
+      "limits": "Hourglass is limited to two players.",
+      "source": "arb:app_en#presetEditorModeFischer,presetEditorModeBronstein,presetEditorModeDelay,gameByoYomiLabel,gameHourglass"
+    },
+    {
+      "id": "multiplayer",
+      "name": "Two to six players",
+      "summary": "Named players, colors, rotation reversal and elimination after time expires.",
+      "platforms": ["iOS", "Android"],
+      "tier": "free",
+      "limits": "Maximum six players.",
+      "source": "arb:app_en#gamePlayerA,gamePlayerF,gameReverseDirection,gameEliminated"
+    },
+    {
+      "id": "history",
+      "name": "Game history and summaries",
+      "summary": "Stores completed game timing locally and shares a text summary.",
+      "platforms": ["iOS", "Android"],
+      "tier": "free",
+      "limits": "No cloud sync or automatic backup.",
+      "source": "arb:app_en#historyTitle,summaryExport;code:lib/history"
+    }
+  ],
+  "not_supported": [
+    "Online multiplayer",
+    "Cloud synchronization",
+    "Certified tournament hardware status",
+    "Automatic cross-device backup"
+  ]
+}

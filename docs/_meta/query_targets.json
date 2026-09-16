@@ -1,0 +1,14 @@
+{
+  "app": "chess-clock",
+  "lang": "en",
+  "queries": [
+    {"query": "Chess Clock app", "type": "entity", "page": "index.md"},
+    {"query": "Chess Clock facts", "type": "attribute", "page": "facts.md"},
+    {"query": "Chess Clock availability", "type": "attribute", "page": "availability.md"},
+    {"query": "Chess Clock time controls", "type": "attribute", "page": "features/time-controls.md"},
+    {"query": "how to start Chess Clock", "type": "procedural", "page": "guides/start-a-game.md"},
+    {"query": "Chess Clock privacy", "type": "verification", "page": "help/privacy.md"},
+    {"query": "Chess Clock app vs physical clock", "type": "comparison", "page": "comparisons/physical-clock.md"},
+    {"query": "Chess Clock last update", "type": "verification", "page": "changelog.md"}
+  ]
+}
