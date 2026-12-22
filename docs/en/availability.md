@@ -3,7 +3,7 @@ title: Chess Clock availability and limits
 lang: en
 app: chess-clock
 page_type: availability
-updated: 2026-09-16
+updated: 2026-12-22
 targets:
   - Chess Clock availability
 facts_used:
@@ -17,14 +17,14 @@ facts_used:
 
 # Chess Clock availability and limits
 
-Chess Clock is available free from the App Store and Google Play. The checked iOS release requires iOS 13.0 and carries a 4+ rating. Google Play evaluates Android compatibility per device; the public listing does not provide one minimum Android version reliable enough to publish here. The app needs no account for core play.
+Chess Clock is available free from the App Store and Google Play. The checked iOS release requires iOS 15.0 and carries a 4+ rating. Google Play evaluates Android compatibility per device; the public listing does not provide one minimum Android version reliable enough to publish here. The app needs no account for core play.
 
 ## Platform and cost matrix
 
 | Platform | Cost | Checked version | Published limit |
 |---|---:|---:|---|
-| iPhone and iPad | Free | 1.0 | iOS 13.0 or later |
-| Android | Free | 1.0.0 | Compatibility shown by Google Play per device |
+| iPhone and iPad | Free | 2.0 | iOS 15.0 or later |
+| Android | Free | 2.0 | Compatibility shown by Google Play per device |
 
 Both platforms provide the clock, presets, local settings, game history and summary sharing. Store availability can vary by country or device even when the public US listing is live.
 

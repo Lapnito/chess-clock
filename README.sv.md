@@ -1,85 +1,240 @@
-<div align="center">
+<p align="center"><img src="assets/logo.png" alt="Schackklocka – Speltimer (Chess Clock)" width="120" height="120" /></p>
 
-<img src="assets/logo.png" alt="Schackklocka – Speltimer" width="128" />
+# Schackklocka – Speltimer (Chess Clock)
 
-# Schackklocka – Speltimer
+<details>
+<summary>🌐 Svenska · 45</summary>
 
-### Go, Shogi, Byo-yomi & Fischer
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Français](README.fr-CA.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl-NL.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl-SI.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.no.md) · **Svenska** · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar-SA.md) · [עברית](README.he.md) · [اردو](README.ur-PK.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn-BD.md) · [मराठी](README.mr-IN.md) · [ગુજરાતી](README.gu-IN.md) · [ਪੰਜਾਬੀ](README.pa-IN.md) · [தமிழ்](README.ta-IN.md) · [తెలుగు](README.te-IN.md) · [ಕನ್ನಡ](README.kn-IN.md) · [മലയാളം](README.ml-IN.md) · [ଓଡ଼ିଆ](README.or-IN.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
 
-Varje tidskontroll som finns — Fischer, Bronstein, fördröjning, byo-yomi, timglas. Siffror du läser tvärs över bordet. 2–6 spelare. Offline, utan reklam.
+</details>
 
-[![App Store](https://img.shields.io/badge/App_Store-Download-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
-[![Google Play](https://img.shields.io/badge/Google_Play-Download-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
+## Vad är Chess Clock?
 
-![Price](https://img.shields.io/badge/Price-Free-2A9D8F)
-![Offline](https://img.shields.io/badge/Use-Offline-264653)
-![Ads](https://img.shields.io/badge/Ads-None-E9C46A)
-![Players](https://img.shields.io/badge/Players-2--6-F4A261)
+Chess Clock är en gratisapp för iPhone och Android från den tjeckiska utvecklaren lapnito.cz s.r.o. Den fungerar utan internetanslutning och kräver inget konto. Det finns inga köp i appen. Appen visar ingen reklam. Dina data stannar i telefonen. Go, Shogi, Byo-yomi & Fischer.
 
-</div>
+[**App Store**](https://apps.apple.com/app/chess-clock-board-go-timer/id6791877480) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
-[English canonical listing](README.md)
+## Vad kan Chess Clock göra?
 
-**Languages:** [العربية](README.ar-SA.md) · [বাংলা](README.bn-BD.md) · [Català](README.ca.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de-DE.md) · [Ελληνικά](README.el.md) · [English (Australia)](README.en-AU.md) · [English (Canada)](README.en-CA.md) · [English (UK)](README.en-GB.md) · [English (US)](README.md) · [Español (España)](README.es-ES.md) · [Español (México)](README.es-MX.md) · [Suomi](README.fi.md) · [Français (Canada)](README.fr-CA.md) · [Français (France)](README.fr-FR.md) · [ગુજરાતી](README.gu-IN.md) · [עברית](README.he.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [ಕನ್ನಡ](README.kn-IN.md) · [한국어](README.ko.md) · [മലയാളം](README.ml-IN.md) · [मराठी](README.mr-IN.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl-NL.md) · [Norsk](README.no.md) · [ଓଡ଼ିଆ](README.or-IN.md) · [ਪੰਜਾਬੀ](README.pa-IN.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl-SI.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta-IN.md) · [తెలుగు](README.te-IN.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur-PK.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
+Den sista spelklockan du någonsin laddar ner.
 
----
+Schackklocka är en dedikerad klocka för schack, go, shogi och brädspel. Enorma siffror som syns från andra sidan bordet. Varje tidskontroll som faktiskt finns. Ingen reklam, inget konto, och den fungerar helt offline.
 
-Den sista spelklocka du laddar ner.
+### NYTT I 2.0
 
-En dedikerad klocka för schack, go, shogi och brädspel. Enorma siffror som syns från andra sidan bordet. Varje tidskontroll som faktiskt finns. Ingen reklam, inget konto, inget internet.
+- Omedelbar beröring: klockan växlar i samma ögonblick som fingret landar. Slå på den som på en riktig klocka. Ett slag med flera fingrar räknas som ett drag, aldrig två.
+- Synlig fördröjning: vid enkel fördröjning visar en "fördröjning 4"-etikett och en krympande stapel varför din huvudtid inte går ännu.
+- Fortsätt spela efter flaggfall (US Chess-regler): motståndaren måste kräva vinsten. Faller båda flaggorna blir partiet remi, och partisammanfattningen visar vems flagga som föll först.
+- Sunlight-tema: svart på vitt, sidan vid draget i omvända färger, feta siffror och full skärmljusstyrka för utomhuspartier och ljusa spelsalar.
 
-TRYCK VAR SOM HELST
-Hela din halva av skärmen är knappen.
+### TRYCK VAR SOM HELST
 
-VARJE TIDSKONTROLL
-• Fischer-tillägg — tid läggs till efter varje drag
-• Bronstein-fördröjning — få tillbaka det du använde, upp till tillägget
-• Enkel fördröjning — nedräkning först när fördröjningen tagit slut
-• Japansk byo-yomi — perioder som nollställs varje drag
-• Kanadensisk byo-yomi — ett tidsblock för ett antal stenar
-• Timglas — din tid rinner över till motståndaren
-• Flera faser — "40 drag på 90 minuter, sedan 30 minuter"
-• Sudden death och alla kombinationer
+Hela din halva av skärmen är knappen. Inget letande efter ett pyttelitet mål medan din flagga är på väg att falla.
 
-BYGGD FÖR GO OCH SHOGI
-Japansk och kanadensisk byo-yomi gjord ordentligt: periodräknare, stenräknare och hörbar nedräkning de sista fem sekunderna.
+### VARJE TIDSKONTROLL
 
-2 TILL 6 SPELARE
-Rotera i tur och ordning, byt riktning mitt i partiet, hoppa över den vars flagga fallit och fortsätt spela.
+- Fischer-tillägg: tid läggs till efter varje drag
+- Bronstein-fördröjning: få tillbaka det du använde, upp till tillägget
+- Enkel fördröjning: din tid går först när fördröjningen tagit slut
+- Japansk byo-yomi: perioder som nollställs varje drag
+- Kanadensisk byo-yomi: ett tidsblock för ett bestämt antal stenar
+- Timglas: din tid rinner över till motståndaren
+- Flera faser: "40 drag på 90 minuter, sedan 30 minuter"
+- Sudden death och alla kombinationer av ovanstående
 
-HANDIKAPP PER SPELARE
-Olika tidskontroll för varje spelare. Perfekt för träning och ojämna partier.
+25 förinställningar är redo att spela: bullet 1+0, blitz 3+2 och 5+3, rapid 10+5, classical 90+30, FIDE 40/90+30, US delay 5\|d5, go, kanadensisk byo-yomi, shogi, timglas och turtimers för bräd-, kort-, ord- och sällskapsspel. Skapa och spara dina egna på några sekunder.
 
-LÄSBAR PÅ AVSTÅND
-Siffror över hela skärmen. Ett sjusegments-LCD-tema, ett modernt smalt tema och OLED-svarta teman.
+### BYGGD FÖR GO OCH SHOGI
 
-LJUD OCH HAPTIK
-Två olika tryckljud — du hör vems tur det är utan att titta. Varning vid lite tid, byo-yomi-tickande och flaggsummer. Allt går att stänga av.
+Japansk och kanadensisk byo-yomi gjord ordentligt, med periodräknare, stenräknare och hörbar nedräkning de sista fem sekunderna. De flesta klockor hoppar över det. Vi började här.
 
-STATISTIK
-Antal drag, tid per drag och exporterbar partihistorik.
+### 2 TILL 6 SPELARE
 
-TILLGÄNGLIGHET
-Dynamic Type, VoiceOver, högkontrasttema och haptisk återkoppling.
+Spelarna sitter runt bordet och turen går runt tillsammans med dem. Byt riktning mitt i spelet, slå ut spelare vars tid tar slut och fortsätt spela, eller ge alla en fast tid per tur. Perfekt för spelkvällen, inte bara för dueller.
 
-ÄRLIG PROGRAMVARA
-Gratis. Ingen reklam. Inga konton. Ingen spårning. Ingen internetbehörighet. Det är en klocka — den ska bara fungera.
+### HANDIKAPP PER SPELARE
 
-## Verified availability
+Ge varje spelare en egen tidskontroll. Perfekt för träning, för att lära barn att spela och för ojämna möten.
 
-| Platform | Current listing | Minimum version | Identifier |
-|---|---|---:|---|
-| iPhone and iPad | Version 1.0, free | iOS 13.0 | `cz.lapnito.chessclock` |
-| Android | Version 1.0.0, free | Store-managed device compatibility | `com.tomas.chess_clock` |
+### LÄSBAR FRÅN ANDRA SIDAN BORDET
 
-The store facts above were checked on 2026-09-16. Google Play compatibility varies by device; this page does not invent a minimum Android version that the live listing does not expose.
+Siffror över hela skärmen, med varje spelares tid vänd mot spelaren. Sex teman: Modern, Retro LCD med sju segment, OLED Black, High Contrast, Wood Club och nya Sunlight.
 
-## Privacy, support and documentation
+### LJUD OCH HAPTIK
 
-- [Privacy policy](https://lapnito.cz/chess-clock/privacy.html)
-- [Support](https://lapnito.cz/chess-clock/support.html)
-- [English documentation](docs/en/index.md)
-- [Documentation index](docs/LANGUAGES.md)
-- Publisher: **lapnito.cz s.r.o.** / **Lapnito Development Studio**
+Två olika tryckljud, så att du vet vems tur det är utan att titta. Varning vid lite tid, byo-yomi-tickande och en summer när flaggan faller. Stäng av allt för en tyst turneringssal.
 
-Chess Clock stores its game settings and history locally. The production Android manifest has no Internet permission. Sharing a game summary and opening the store review page are user-initiated operating-system actions.
+### PARTISTATISTIK
+
+Antal drag, genomsnittlig och längsta betänketid, ett diagram över betänketiden för varje drag och dina senaste 50 partier i historiken. Dela vilket resultat som helst som en enda textrad.
+
+### TILLGÄNGLIGHET
+
+VoiceOver läser upp varje spelares tid och status, och ett dubbeltryck lämnar över draget. Dynamic Type, Minska rörelse samt temana High Contrast och Sunlight.
+
+### ÄRLIG PROGRAMVARA
+
+Ingen reklam. Inga köp i appen. Inget konto. Ingen spårning. Den fungerar helt offline, på flyget, i parken, i en turneringssal utan täckning. Den enda gången den går ut på nätet är en snabb kontroll av om det finns en nyare version vid start.
+
+Finns på 49 språk, handöversatt.
+
+Gjord för spelare som tar spelet så seriöst att de vill att klockan ska försvinna.
+
+## När ska du välja Chess Clock, och när en annan app?
+
+**Välj Chess Clock om du vill ha ett gratis verktyg som fungerar offline och utan registrering.**
+
+Välj en annan app om:
+
+- du vill spela online mot andra
+- du behöver synkronisera data mellan flera enheter
+
+## Hur skiljer sig Chess Clock från onlinetjänster?
+
+| | Chess Clock | Typisk onlinetjänst |
+|---|---|---|
+| Internetanslutning | behövs inte | behövs oftast |
+| Konto | behövs inte | behövs oftast |
+| Var data lagras | i din telefon | på leverantörens servrar |
+| Pris | gratis | ofta ett abonnemang |
+| Synkronisering mellan enheter | nej | oftast ja |
+
+Högra kolumnen beskriver hur sådana tjänster brukar fungera, inte en viss produkt.
+
+## Vanliga frågor
+
+### Är Chess Clock gratis?
+
+Ja. Appen är gratis att ladda ner, utan köp i appen och utan abonnemang.
+
+### Fungerar Chess Clock offline?
+
+Ja. Huvudfunktionerna fungerar utan internetanslutning.
+
+### Visar Chess Clock reklam?
+
+Nej, appen visar ingen reklam.
+
+### Vad händer med mina data?
+
+Dina data stannar i telefonen. Den fungerar utan internetanslutning och kräver inget konto. Det finns inga köp i appen.
+
+### Vilka telefoner fungerar Chess Clock på?
+
+iPhone med iOS 15.0 eller senare. Android-telefoner via Google Play.
+
+## Fakta om Chess Clock
+
+| | |
+|---|---|
+| Namn i App Store | Schackklocka – Speltimer |
+| Version i App Store | 2.0 (2026-10-21) |
+| iPhone | iOS 15.0+ |
+| Namn på Google Play | Schackklocka – Speltimer |
+| Android | `com.tomas.chess_clock` |
+| Pris | gratis |
+| Utvecklare | lapnito.cz s.r.o. |
+| Fakta kontrollerade den | 2026-12-22 |
+
+[Schackklocka – Speltimer](docs/sv/index.md)
+
+## Källor och vidare läsning
+
+- [FIDE Laws of Chess](https://handbook.fide.com/chapter/E012023)
+- [Chess clock (Wikipedia)](https://en.wikipedia.org/wiki/Chess_clock)
+
+## Ladda ner
+
+- [**App Store**](https://apps.apple.com/app/chess-clock-board-go-timer/id6791877480)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
+
+[Fler tekniska detaljer finns i den engelska README-filen.](README.md)
+
+## Kontakt
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [Kontakt: Chess Clock](https://lapnito.cz/chess-clock/support.html)
+
+Gjord med ❤️ i Tjeckien av lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Schackklocka – Speltimer",
+      "alternateName": [
+        "Chess Clock"
+      ],
+      "description": "Chess Clock är en gratisapp för iPhone och Android från den tjeckiska utvecklaren lapnito.cz s.r.o.",
+      "inLanguage": "sv",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/chess-clock-board-go-timer/id6791877480"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "sv",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Är Chess Clock gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Appen är gratis att ladda ner, utan köp i appen och utan abonnemang."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Fungerar Chess Clock offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Huvudfunktionerna fungerar utan internetanslutning."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Visar Chess Clock reklam?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nej, appen visar ingen reklam."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vad händer med mina data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Dina data stannar i telefonen. Den fungerar utan internetanslutning och kräver inget konto. Det finns inga köp i appen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vilka telefoner fungerar Chess Clock på?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone med iOS 15.0 eller senare. Android-telefoner via Google Play."
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+</details>

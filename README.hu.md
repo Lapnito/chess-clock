@@ -1,85 +1,240 @@
-<div align="center">
+<p align="center"><img src="assets/logo.png" alt="Sakkóra – Társasjáték timer (Chess Clock)" width="120" height="120" /></p>
 
-<img src="assets/logo.png" alt="Sakkóra – Társasjáték timer" width="128" />
+# Sakkóra – Társasjáték timer (Chess Clock)
 
-# Sakkóra – Társasjáték timer
+<details>
+<summary>🌐 Magyar · 45</summary>
 
-### Go, Shogi, Byo-yomi, Fischer
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Français](README.fr-CA.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl-NL.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl-SI.md) · [Hrvatski](README.hr.md) · **Magyar** · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.no.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar-SA.md) · [עברית](README.he.md) · [اردو](README.ur-PK.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn-BD.md) · [मराठी](README.mr-IN.md) · [ગુજરાતી](README.gu-IN.md) · [ਪੰਜਾਬੀ](README.pa-IN.md) · [தமிழ்](README.ta-IN.md) · [తెలుగు](README.te-IN.md) · [ಕನ್ನಡ](README.kn-IN.md) · [മലയാളം](README.ml-IN.md) · [ଓଡ଼ିଆ](README.or-IN.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
 
-Minden létező időbeosztás — Fischer, Bronstein, késleltetés, byo-yomi, homokóra. Az asztal túloldaláról is olvasható számok. 2–6 játékos. Offline, reklám nélkül.
+</details>
 
-[![App Store](https://img.shields.io/badge/App_Store-Download-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
-[![Google Play](https://img.shields.io/badge/Google_Play-Download-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
+## Mi az a Chess Clock?
 
-![Price](https://img.shields.io/badge/Price-Free-2A9D8F)
-![Offline](https://img.shields.io/badge/Use-Offline-264653)
-![Ads](https://img.shields.io/badge/Ads-None-E9C46A)
-![Players](https://img.shields.io/badge/Players-2--6-F4A261)
+A(z) Chess Clock ingyenes alkalmazás a következőkre: iPhone és Android. Fejlesztője a cseh lapnito.cz s.r.o. Internetkapcsolat és fiók nélkül működik. Nincsenek alkalmazáson belüli vásárlások. Az alkalmazás nem jelenít meg hirdetéseket. Az adatai a telefonján maradnak. Go, Shogi, Byo-yomi, Fischer.
 
-</div>
+[**App Store**](https://apps.apple.com/app/chess-clock-board-go-timer/id6791877480) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
-[English canonical listing](README.md)
+## Mire képes a(z) Chess Clock?
 
-**Languages:** [العربية](README.ar-SA.md) · [বাংলা](README.bn-BD.md) · [Català](README.ca.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de-DE.md) · [Ελληνικά](README.el.md) · [English (Australia)](README.en-AU.md) · [English (Canada)](README.en-CA.md) · [English (UK)](README.en-GB.md) · [English (US)](README.md) · [Español (España)](README.es-ES.md) · [Español (México)](README.es-MX.md) · [Suomi](README.fi.md) · [Français (Canada)](README.fr-CA.md) · [Français (France)](README.fr-FR.md) · [ગુજરાતી](README.gu-IN.md) · [עברית](README.he.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [ಕನ್ನಡ](README.kn-IN.md) · [한국어](README.ko.md) · [മലയാളം](README.ml-IN.md) · [मराठी](README.mr-IN.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl-NL.md) · [Norsk](README.no.md) · [ଓଡ଼ିଆ](README.or-IN.md) · [ਪੰਜਾਬੀ](README.pa-IN.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl-SI.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta-IN.md) · [తెలుగు](README.te-IN.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur-PK.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
+Az utolsó játékóra, amit valaha letöltesz.
 
----
+A Sakkóra dedikált óra sakkhoz, góhoz, sógihoz és társasjátékokhoz. Óriási számjegyek, amiket az asztal túloldaláról is elolvasol. Minden időbeosztás, ami tényleg létezik. Reklám nélkül, fiók nélkül, és teljesen offline működik.
 
-Az utolsó játékóra, amit letöltesz.
+### ÚJ A 2.0-BAN
 
-Dedikált óra sakkhoz, góhoz, sógihoz és társasjátékokhoz. Óriási számjegyek, amiket az asztal túloldaláról is elolvasol. Minden időbeosztás, ami tényleg létezik. Reklám nélkül, fiók nélkül, internet nélkül.
+- Azonnali érintés: az óra abban a pillanatban vált, amikor az ujjad hozzáér. Csapj rá, mint egy igazi órára. A több ujjal leadott csapás egy lépésnek számít, sosem kettőnek.
+- Látható késleltetés: egyszerű késleltetésnél egy „késleltetés 4" jelvény és egy fogyó sáv mutatja, miért nem fogy még a fő időd.
+- Játék zászlóesés után is (US Chess szabályok): az ellenfelednek kell igényelnie a győzelmet. Ha mindkét zászló leesik, a játszma döntetlen, és az összesítő rögzíti, kinek esett le előbb a zászlója.
+- Sunlight téma: fekete a fehéren, a lépésre következő oldal inverz színekkel, vastag számjegyek és teljes képernyő-fényerő szabadtéri játszmákhoz és világos termekhez.
 
-KOPPINTS BÁRHOL
-A képernyő teljes oldalad a gomb.
+### KOPPINTS BÁRHOL
 
-MINDEN IDŐBEOSZTÁS
-• Fischer-növekmény — idő minden lépés után
-• Bronstein-késleltetés — visszakapod, amit elhasználtál, a növekményig
-• Egyszerű késleltetés — a visszaszámlálás csak a késleltetés után indul
-• Japán byo-yomi — periódusok, amik minden lépésnél nullázódnak
-• Kanadai byo-yomi — egy időblokk adott számú kőre
-• Homokóra — a te időd az ellenfélhez folyik
-• Több szakasz — „40 lépés 90 perc alatt, aztán 30 perc"
-• Hirtelen halál és bármilyen kombináció
+A képernyő teljes oldalad a gomb. Nem kell egy apró célpontot keresgélned, miközben esik a zászlód.
 
-GÓHOZ ÉS SÓGIHOZ KÉSZÜLT
-Japán és kanadai byo-yomi rendesen megcsinálva: periódusszámláló, kőszámláló és hangos visszaszámlálás az utolsó öt másodpercre.
+### MINDEN IDŐBEOSZTÁS
 
-2-TŐL 6 JÁTÉKOSIG
-Körbe sorrendben, irányváltás játék közben, az idővesztes kihagyása és a játék folytatódik.
+- Fischer-növekmény: minden lépés után hozzáadott idő
+- Bronstein-késleltetés: visszakapod, amit elhasználtál, a növekményig
+- Egyszerű késleltetés: az időd csak a késleltetés lejárta után kezd fogyni
+- Japán byo-yomi: periódusok, amelyek minden lépésnél újraindulnak
+- Kanadai byo-yomi: egy időblokk adott számú kőre
+- Homokóra: a te időd az ellenfeledhez folyik át
+- Több szakaszos időbeosztás: „40 lépés 90 perc alatt, aztán 30 perc"
+- Hirtelen halál és a fentiek bármilyen kombinációja
 
-JÁTÉKOSONKÉNTI ELŐNY
-Mindenkinek más időbeosztás. Ideális tanításhoz és egyenlőtlen partikhoz.
+25 előbeállítás vár játékra: bullet 1+0, blitz 3+2 és 5+3, rapid 10+5, classical 90+30, FIDE 40/90+30, US delay 5\|d5, go, kanadai byo-yomi, sógi, homokóra, valamint körönkénti időzítők tábla-, kártya-, szó- és partijátékokhoz. A sajátodat pár másodperc alatt összeállítod és elmented.
 
-MESSZIRŐL OLVASHATÓ
-Teljes képernyős számjegyek. Hétszegmenses LCD téma, modern keskeny téma és OLED-fekete témák.
+### GÓHOZ ÉS SÓGIHOZ KÉSZÜLT
 
-HANG ÉS REZGÉS
-Két különböző koppintáshang — hallod, ki következik, ránézés nélkül. Kevés idő figyelmeztetés, byo-yomi ketyegés és zümmögő. Mind kikapcsolható.
+Japán és kanadai byo-yomi rendesen megcsinálva: periódusszámláló, kőszámláló és hangos visszaszámlálás az utolsó öt másodpercben. A legtöbb óra ezt kihagyja. Mi ezzel kezdtük.
 
-STATISZTIKA
-Lépésszám, lépésenkénti idő és exportálható játszmatörténet.
+### 2-TŐL 6 JÁTÉKOSIG
 
-AKADÁLYMENTESÍTÉS
-Dynamic Type, VoiceOver, nagy kontrasztú témák és haptikus visszajelzés.
+A játékosok körülülik az asztalt, és a kör velük együtt halad körbe. Fordíts irányt játék közben, ejtsd ki azokat, akiknek lejárt az ideje, és játsszatok tovább, vagy adj mindenkinek fix időt körönként. Tökéletes társasjáték-estékre, nem csak párharcokra.
 
-TISZTESSÉGES SZOFTVER
-Ingyenes. Reklám nélkül. Fiók nélkül. Követés nélkül. Internet-engedély nélkül. Ez egy óra — egyszerűen működjön.
+### JÁTÉKOSONKÉNTI ELŐNY
 
-## Verified availability
+Adj minden játékosnak más időbeosztást. Ideális edzéshez, gyerekek tanításához és egyenlőtlen erejű párosításokhoz.
 
-| Platform | Current listing | Minimum version | Identifier |
-|---|---|---:|---|
-| iPhone and iPad | Version 1.0, free | iOS 13.0 | `cz.lapnito.chessclock` |
-| Android | Version 1.0.0, free | Store-managed device compatibility | `com.tomas.chess_clock` |
+### AZ ASZTAL TÚLOLDALÁRÓL IS OLVASHATÓ
 
-The store facts above were checked on 2026-09-16. Google Play compatibility varies by device; this page does not invent a minimum Android version that the live listing does not expose.
+Teljes képernyős számjegyek, mindegyik játékos ideje felé fordítva. Hat téma: Modern, hétszegmenses Retro LCD, OLED Black, High Contrast, Wood Club és az új Sunlight.
 
-## Privacy, support and documentation
+### HANG ÉS REZGÉS
 
-- [Privacy policy](https://lapnito.cz/chess-clock/privacy.html)
-- [Support](https://lapnito.cz/chess-clock/support.html)
-- [English documentation](docs/en/index.md)
-- [Documentation index](docs/LANGUAGES.md)
-- Publisher: **lapnito.cz s.r.o.** / **Lapnito Development Studio**
+Két különböző koppintáshang, így ránézés nélkül tudod, ki következik. Kevés idő figyelmeztetés, byo-yomi ketyegés és zászlóesést jelző berregő. Csendes versenyteremben mindet kikapcsolhatod.
 
-Chess Clock stores its game settings and history locally. The production Android manifest has no Internet permission. Sharing a game summary and opening the store review page are user-initiated operating-system actions.
+### JÁTSZMASTATISZTIKA
+
+Lépésszám, átlagos és leghosszabb gondolkodási idő, gondolkodásiidő-grafikon minden lépésről, és az utolsó 50 játszmád előzményei. Bármely eredményt megoszthatod egyetlen szövegsorként.
+
+### AKADÁLYMENTESÍTÉS
+
+A VoiceOver felolvassa minden játékos idejét és állapotát, a dupla koppintás pedig átadja a lépést. Dynamic Type, Mozgás csökkentése, valamint High Contrast és Sunlight témák.
+
+### TISZTESSÉGES SZOFTVER
+
+Reklám nélkül. Alkalmazáson belüli vásárlás nélkül. Fiók nélkül. Követés nélkül. Teljesen offline működik: repülőn, parkban, térerő nélküli versenyteremben. Csak indításkor kapcsolódik röviden az internethez, hogy megnézze, van-e újabb verzió.
+
+49 nyelven érhető el, kézzel fordítva.
+
+Azoknak a játékosoknak készült, akik annyira komolyan veszik a játékot, hogy azt szeretnék, ha az óra eltűnne.
+
+## Mikor érdemes a(z) Chess Clock alkalmazást választani, és mikor másikat?
+
+**Válassza a(z) Chess Clock alkalmazást, ha ingyenes, offline és regisztráció nélkül működő eszközt szeretne.**
+
+Válasszon másik alkalmazást, ha:
+
+- online szeretne mások ellen játszani
+- több eszköz között kell adatokat szinkronizálnia
+
+## Miben más a(z) Chess Clock, mint az online szolgáltatások?
+
+| | Chess Clock | Szokásos online szolgáltatás |
+|---|---|---|
+| Internetkapcsolat | nem kell | általában kell |
+| Fiók | nem kell | általában kell |
+| Az adatok helye | a telefonján | a szolgáltató szerverein |
+| Ár | ingyenes | gyakran előfizetés |
+| Szinkronizálás eszközök között | nem | általában igen |
+
+A jobb oldali oszlop az ilyen szolgáltatások szokásos működését írja le, nem egy konkrét terméket.
+
+## Gyakori kérdések
+
+### Ingyenes a(z) Chess Clock?
+
+Igen. A letöltés ingyenes, alkalmazáson belüli vásárlások és előfizetés nélkül.
+
+### Működik a(z) Chess Clock offline?
+
+Igen. A fő funkciók internetkapcsolat nélkül működnek.
+
+### Megjelenít hirdetéseket a(z) Chess Clock?
+
+Nem, az alkalmazás nem jelenít meg hirdetéseket.
+
+### Mi történik az adataimmal?
+
+Az adatai a telefonján maradnak. Internetkapcsolat és fiók nélkül működik. Nincsenek alkalmazáson belüli vásárlások.
+
+### Milyen telefonokon működik a(z) Chess Clock?
+
+iPhone iOS 15.0 vagy újabb rendszerrel. Android telefonok a Google Playen keresztül.
+
+## Tények: Chess Clock
+
+| | |
+|---|---|
+| Név az App Store-ban | Sakkóra – Társasjáték timer |
+| Verzió az App Store-ban | 2.0 (2026-10-21) |
+| iPhone | iOS 15.0+ |
+| Név a Google Playen | Sakkóra – Társasjáték timer |
+| Android | `com.tomas.chess_clock` |
+| Ár | ingyenes |
+| Fejlesztő | lapnito.cz s.r.o. |
+| A tények ellenőrizve | 2026-12-22 |
+
+[Sakkóra – Társasjáték timer](docs/hu/index.md)
+
+## Források és további olvasnivaló
+
+- [FIDE Laws of Chess](https://handbook.fide.com/chapter/E012023)
+- [Chess clock (Wikipedia)](https://en.wikipedia.org/wiki/Chess_clock)
+
+## Letöltés
+
+- [**App Store**](https://apps.apple.com/app/chess-clock-board-go-timer/id6791877480)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
+
+[További technikai részletek az angol README-ben találhatók.](README.md)
+
+## Kapcsolat
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [Kapcsolat: Chess Clock](https://lapnito.cz/chess-clock/support.html)
+
+❤️-vel készült Csehországban, lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Sakkóra – Társasjáték timer",
+      "alternateName": [
+        "Chess Clock"
+      ],
+      "description": "A(z) Chess Clock ingyenes alkalmazás a következőkre: iPhone és Android. Fejlesztője a cseh lapnito.cz s.r.o.",
+      "inLanguage": "hu",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/chess-clock-board-go-timer/id6791877480"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "hu",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ingyenes a(z) Chess Clock?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Igen. A letöltés ingyenes, alkalmazáson belüli vásárlások és előfizetés nélkül."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Működik a(z) Chess Clock offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Igen. A fő funkciók internetkapcsolat nélkül működnek."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Megjelenít hirdetéseket a(z) Chess Clock?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nem, az alkalmazás nem jelenít meg hirdetéseket."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mi történik az adataimmal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Az adatai a telefonján maradnak. Internetkapcsolat és fiók nélkül működik. Nincsenek alkalmazáson belüli vásárlások."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Milyen telefonokon működik a(z) Chess Clock?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone iOS 15.0 vagy újabb rendszerrel. Android telefonok a Google Playen keresztül."
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+</details>

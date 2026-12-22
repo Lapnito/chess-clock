@@ -1,85 +1,240 @@
-<div align="center">
+<p align="center"><img src="assets/logo.png" alt="Шахматные часы и Го (Chess Clock)" width="120" height="120" /></p>
 
-<img src="assets/logo.png" alt="Шахматные часы и Го" width="128" />
+# Шахматные часы и Го (Chess Clock)
 
-# Шахматные часы и Го
+<details>
+<summary>🌐 Русский · 45</summary>
 
-### Бё-ёми, Фишер, 2–6 игроков
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Français](README.fr-CA.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl-NL.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl-SI.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · **Русский** · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.no.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar-SA.md) · [עברית](README.he.md) · [اردو](README.ur-PK.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn-BD.md) · [मराठी](README.mr-IN.md) · [ગુજરાતી](README.gu-IN.md) · [ਪੰਜਾਬੀ](README.pa-IN.md) · [தமிழ்](README.ta-IN.md) · [తెలుగు](README.te-IN.md) · [ಕನ್ನಡ](README.kn-IN.md) · [മലയാളം](README.ml-IN.md) · [ଓଡ଼ିଆ](README.or-IN.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
 
-Все существующие контроли времени — Фишер, Бронштейн, задержка, бё-ёми, песочные часы. Цифры видно через весь стол. 2–6 игроков. Офлайн, без рекламы.
+</details>
 
-[![App Store](https://img.shields.io/badge/App_Store-Download-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
-[![Google Play](https://img.shields.io/badge/Google_Play-Download-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
+## Что такое Chess Clock?
 
-![Price](https://img.shields.io/badge/Price-Free-2A9D8F)
-![Offline](https://img.shields.io/badge/Use-Offline-264653)
-![Ads](https://img.shields.io/badge/Ads-None-E9C46A)
-![Players](https://img.shields.io/badge/Players-2--6-F4A261)
+Chess Clock — бесплатное приложение для iPhone и Android от чешского разработчика lapnito.cz s.r.o. Оно работает без интернета и не требует аккаунта. Встроенных покупок нет. Приложение не показывает рекламу. Ваши данные остаются на телефоне. Бё-ёми, Фишер, 2–6 игроков.
 
-</div>
+[**App Store**](https://apps.apple.com/app/chess-clock-board-go-timer/id6791877480) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
-[English canonical listing](README.md)
-
-**Languages:** [العربية](README.ar-SA.md) · [বাংলা](README.bn-BD.md) · [Català](README.ca.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de-DE.md) · [Ελληνικά](README.el.md) · [English (Australia)](README.en-AU.md) · [English (Canada)](README.en-CA.md) · [English (UK)](README.en-GB.md) · [English (US)](README.md) · [Español (España)](README.es-ES.md) · [Español (México)](README.es-MX.md) · [Suomi](README.fi.md) · [Français (Canada)](README.fr-CA.md) · [Français (France)](README.fr-FR.md) · [ગુજરાતી](README.gu-IN.md) · [עברית](README.he.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [ಕನ್ನಡ](README.kn-IN.md) · [한국어](README.ko.md) · [മലയാളം](README.ml-IN.md) · [मराठी](README.mr-IN.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl-NL.md) · [Norsk](README.no.md) · [ଓଡ଼ିଆ](README.or-IN.md) · [ਪੰਜਾਬੀ](README.pa-IN.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl-SI.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta-IN.md) · [తెలుగు](README.te-IN.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur-PK.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
-
----
+## Что умеет Chess Clock?
 
 Последние игровые часы, которые вы скачаете.
 
-Специальные часы для шахмат, го, сёги и настольных игр. Огромные цифры, которые видно с другого конца стола. Все контроли времени, которые действительно существуют. Без рекламы, без аккаунта, без интернета.
+«Шахматные часы и Го» — специальные часы для шахмат, го, сёги и настольных игр. Огромные цифры, которые видно с другого конца стола. Все контроли времени, которые действительно существуют. Без рекламы, без аккаунта и полностью офлайн.
 
-НАЖМИТЕ ГДЕ УГОДНО
+### НОВОЕ В ВЕРСИИ 2.0
+
+- Мгновенное касание: часы переключаются в тот момент, когда палец касается экрана. Хлопайте по ним, как по настоящим часам. Хлопок несколькими пальцами засчитывается как один ход, а не два.
+- Наглядная задержка: при простой задержке значок «задержка 4» и сокращающаяся полоска показывают, почему основное время ещё не идёт.
+- Игра после падения флажка (правила US Chess): сопернику нужно заявить о победе. Если упали оба флажка — ничья, а итог партии фиксирует, чей флажок упал первым.
+- Тема Sunlight: чёрное на белом, сторона, чей ход, в инверсии, жирные цифры и максимальная яркость экрана для игры на улице и в ярко освещённых залах.
+
+### НАЖМИТЕ ГДЕ УГОДНО
+
 Вся ваша половина экрана — это кнопка. Не нужно целиться в крошечный элемент, пока падает флажок.
 
-ВСЕ КОНТРОЛИ ВРЕМЕНИ
-• Добавление Фишера — время после каждого хода
-• Задержка Бронштейна — возврат потраченного, но не больше добавки
-• Простая задержка — отсчёт начинается после истечения задержки
-• Японское бё-ёми — периоды, обнуляемые каждым ходом
-• Канадское бё-ёми — блок времени на заданное число камней
-• Песочные часы — ваше время перетекает к сопернику
-• Многоэтапный контроль — «40 ходов за 90 минут, затем 30 минут»
-• Внезапная смерть и любые сочетания
+### ВСЕ КОНТРОЛИ ВРЕМЕНИ
 
-СДЕЛАНО ДЛЯ ГО И СЁГИ
-Японское и канадское бё-ёми реализованы правильно: счётчик периодов, счётчик камней и звуковой отсчёт последних пяти секунд. Большинство часов это пропускают. Мы начали именно с этого.
+- Добавление Фишера: время прибавляется после каждого хода
+- Задержка Бронштейна: возврат потраченного, но не больше добавки
+- Простая задержка: ваше время идёт только после истечения задержки
+- Японское byo-yomi: периоды, обнуляемые каждым ходом
+- Канадское byo-yomi: блок времени на заданное число камней
+- Песочные часы: ваше время перетекает к сопернику
+- Многоэтапный контроль: «40 ходов за 90 минут, затем 30 минут»
+- Внезапная смерть и любые сочетания перечисленного
 
-ОТ 2 ДО 6 ИГРОКОВ
-Ход по кругу, смена направления посреди партии, выбывание по флажку — игра продолжается.
+25 готовых пресетов: bullet 1+0, blitz 3+2 и 5+3, rapid 10+5, classical 90+30, FIDE 40/90+30, US delay 5\|d5, го, канадское byo-yomi, сёги, песочные часы и таймеры хода для настольных, карточных и словесных игр и игр для вечеринок. Свой пресет можно собрать и сохранить за считаные секунды.
 
-ФОРА ДЛЯ КАЖДОГО
-Свой контроль времени для каждого игрока. Идеально для обучения и неравных партий.
+### СДЕЛАНО ДЛЯ ГО И СЁГИ
 
-ВИДНО ЧЕРЕЗ СТОЛ
-Цифры во весь экран. Тема семисегментного ЖК, современная узкая тема и чёрные темы для OLED.
+Японское и канадское byo-yomi реализованы правильно: счётчик периодов, счётчик камней и звуковой отсчёт последних пяти секунд. Большинство часов это пропускают. Мы начали именно с этого.
 
-ЗВУК И ВИБРАЦИЯ
-Два разных тона нажатия — вы слышите, чей ход, не глядя. Предупреждение о нехватке времени, тики бё-ёми, зуммер падения флажка. Всё отключается.
+### ОТ 2 ДО 6 ИГРОКОВ
 
-СТАТИСТИКА
-Число ходов, время на ход и экспортируемая история партии.
+Игроки сидят вокруг стола, и ход идёт по кругу вместе с ними. Меняйте направление посреди партии, исключайте тех, у кого кончилось время, и играйте дальше — или дайте каждому фиксированное время на ход. Идеально для вечера настольных игр, а не только для дуэлей.
 
-ДОСТУПНОСТЬ
-Dynamic Type, VoiceOver, контрастные темы и тактильная отдача.
+### ФОРА ДЛЯ КАЖДОГО
 
-ЧЕСТНОЕ ПО
-Бесплатно. Без рекламы. Без аккаунтов. Без слежки. Без доступа в интернет. Это часы — они просто должны работать.
+Свой контроль времени для каждого игрока. Идеально для тренировок, обучения детей и неравных партий.
 
-## Verified availability
+### ВИДНО ЧЕРЕЗ СТОЛ
 
-| Platform | Current listing | Minimum version | Identifier |
-|---|---|---:|---|
-| iPhone and iPad | Version 1.0, free | iOS 13.0 | `cz.lapnito.chessclock` |
-| Android | Version 1.0.0, free | Store-managed device compatibility | `com.tomas.chess_clock` |
+Цифры во весь экран, время каждого игрока развёрнуто к нему. Шесть тем: Modern, Retro LCD с семисегментными цифрами, OLED Black, High Contrast, Wood Club и новая Sunlight.
 
-The store facts above were checked on 2026-09-16. Google Play compatibility varies by device; this page does not invent a minimum Android version that the live listing does not expose.
+### ЗВУК И ВИБРАЦИЯ
 
-## Privacy, support and documentation
+Два разных тона нажатия — вы слышите, чей ход, не глядя. Предупреждение о нехватке времени, тиканье byo-yomi и зуммер падения флажка. Для тихого турнирного зала всё отключается.
 
-- [Privacy policy](https://lapnito.cz/chess-clock/privacy.html)
-- [Support](https://lapnito.cz/chess-clock/support.html)
-- [English documentation](docs/en/index.md)
-- [Documentation index](docs/LANGUAGES.md)
-- Publisher: **lapnito.cz s.r.o.** / **Lapnito Development Studio**
+### СТАТИСТИКА ПАРТИИ
 
-Chess Clock stores its game settings and history locally. The production Android manifest has no Internet permission. Sharing a game summary and opening the store review page are user-initiated operating-system actions.
+Число ходов, среднее и самое долгое обдумывание, график времени на обдумывание каждого хода и история последних 50 партий. Любым результатом можно поделиться одной строкой текста.
+
+### ДОСТУПНОСТЬ
+
+VoiceOver зачитывает время и состояние каждого игрока, а двойное касание передаёт ход. Dynamic Type, «Уменьшение движения», темы High Contrast и Sunlight.
+
+### ЧЕСТНОЕ ПО
+
+Без рекламы. Без встроенных покупок. Без аккаунта. Без слежки. Работает полностью офлайн: в самолёте, в парке, в турнирном зале без связи. В сеть приложение выходит лишь для одного — быстрой проверки новой версии при запуске.
+
+Доступно на 49 языках, переведено вручную.
+
+Для игроков, которые относятся к игре настолько серьёзно, что хотят, чтобы часы исчезли.
+
+## Когда выбрать Chess Clock, а когда другое приложение?
+
+**Выберите Chess Clock, если вам нужен бесплатный инструмент, который работает офлайн и без регистрации.**
+
+Выберите другое приложение, если:
+
+- вы хотите играть онлайн против других людей
+- вам нужно синхронизировать данные между несколькими устройствами
+
+## Чем Chess Clock отличается от онлайн-сервисов?
+
+| | Chess Clock | Обычный онлайн-сервис |
+|---|---|---|
+| Подключение к интернету | не нужно | обычно нужно |
+| Аккаунт | не нужно | обычно нужно |
+| Где хранятся данные | на телефоне | на серверах поставщика |
+| Цена | бесплатно | часто подписка |
+| Синхронизация между устройствами | нет | обычно да |
+
+Правый столбец описывает, как обычно работают такие сервисы, а не один конкретный продукт.
+
+## Частые вопросы
+
+### Chess Clock — бесплатное приложение?
+
+Да. Скачивание бесплатное, без встроенных покупок и без подписки.
+
+### Работает ли Chess Clock офлайн?
+
+Да. Основные функции работают без интернета.
+
+### Показывает ли Chess Clock рекламу?
+
+Нет, приложение не показывает рекламу.
+
+### Что происходит с моими данными?
+
+Ваши данные остаются на телефоне. Оно работает без интернета и не требует аккаунта. Встроенных покупок нет.
+
+### На каких телефонах работает Chess Clock?
+
+iPhone с iOS 15.0 или новее. Телефоны Android через Google Play.
+
+## Факты о Chess Clock
+
+| | |
+|---|---|
+| Название в App Store | Шахматные часы и Го |
+| Версия в App Store | 2.0 (2026-10-21) |
+| iPhone | iOS 15.0+ |
+| Название в Google Play | Шахматные часы и Го |
+| Android | `com.tomas.chess_clock` |
+| Цена | бесплатно |
+| Разработчик | lapnito.cz s.r.o. |
+| Факты проверены | 2026-12-22 |
+
+[Шахматные часы и Го](docs/ru/index.md)
+
+## Источники и дополнительные материалы
+
+- [FIDE Laws of Chess](https://handbook.fide.com/chapter/E012023)
+- [Chess clock (Wikipedia)](https://en.wikipedia.org/wiki/Chess_clock)
+
+## Скачать
+
+- [**App Store**](https://apps.apple.com/app/chess-clock-board-go-timer/id6791877480)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
+
+[Больше технических подробностей — в английском README.](README.md)
+
+## Контакты
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [Контакты: Chess Clock](https://lapnito.cz/chess-clock/support.html)
+
+Сделано с ❤️ в Чехии, lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Шахматные часы и Го",
+      "alternateName": [
+        "Chess Clock"
+      ],
+      "description": "Chess Clock — бесплатное приложение для iPhone и Android от чешского разработчика lapnito.cz s.r.o.",
+      "inLanguage": "ru",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/chess-clock-board-go-timer/id6791877480"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ru",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Chess Clock — бесплатное приложение?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Скачивание бесплатное, без встроенных покупок и без подписки."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Работает ли Chess Clock офлайн?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Да. Основные функции работают без интернета."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Показывает ли Chess Clock рекламу?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Нет, приложение не показывает рекламу."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Что происходит с моими данными?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ваши данные остаются на телефоне. Оно работает без интернета и не требует аккаунта. Встроенных покупок нет."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "На каких телефонах работает Chess Clock?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone с iOS 15.0 или новее. Телефоны Android через Google Play."
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+</details>

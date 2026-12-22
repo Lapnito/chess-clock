@@ -1,85 +1,251 @@
-<div align="center">
-
-<img src="assets/logo.png" alt="Chess Clock: Board & Go Timer" width="128" />
+<p align="center"><img src="assets/logo.png" alt="Chess Clock: Board &amp; Go Timer" width="120" height="120" /></p>
 
 # Chess Clock: Board & Go Timer
 
-### Shogi, Byo-yomi, Fischer, 2–6
+<details>
+<summary>🌐 English · 45</summary>
 
-Every time control that exists — Fischer, Bronstein, delay, byo-yomi, hourglass. Digits you can read across the table. 2–6 players. Offline, no ads.
+**English** · [Čeština](README.cs.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Français](README.fr-CA.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl-NL.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl-SI.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.no.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar-SA.md) · [עברית](README.he.md) · [اردو](README.ur-PK.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn-BD.md) · [मराठी](README.mr-IN.md) · [ગુજરાતી](README.gu-IN.md) · [ਪੰਜਾਬੀ](README.pa-IN.md) · [தமிழ்](README.ta-IN.md) · [తెలుగు](README.te-IN.md) · [ಕನ್ನಡ](README.kn-IN.md) · [മലയാളം](README.ml-IN.md) · [ଓଡ଼ିଆ](README.or-IN.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
 
-[![App Store](https://img.shields.io/badge/App_Store-Download-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
-[![Google Play](https://img.shields.io/badge/Google_Play-Download-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
+</details>
 
-![Price](https://img.shields.io/badge/Price-Free-2A9D8F)
-![Offline](https://img.shields.io/badge/Use-Offline-264653)
-![Ads](https://img.shields.io/badge/Ads-None-E9C46A)
-![Players](https://img.shields.io/badge/Players-2--6-F4A261)
+## What is Chess Clock?
 
-</div>
+Chess Clock is a free app for iPhone and Android by the Czech developer lapnito.cz s.r.o. It works without an internet connection and needs no account. There are no in-app purchases. The app shows no ads. Your data stays on your phone. A flexible chess clock for board games with increment, delay and byo-yomi.
 
-[English canonical listing](README.md)
+[**App Store**](https://apps.apple.com/app/chess-clock-board-go-timer/id6791877480) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
-**Languages:** [العربية](README.ar-SA.md) · [বাংলা](README.bn-BD.md) · [Català](README.ca.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de-DE.md) · [Ελληνικά](README.el.md) · [English (Australia)](README.en-AU.md) · [English (Canada)](README.en-CA.md) · [English (UK)](README.en-GB.md) · [English (US)](README.md) · [Español (España)](README.es-ES.md) · [Español (México)](README.es-MX.md) · [Suomi](README.fi.md) · [Français (Canada)](README.fr-CA.md) · [Français (France)](README.fr-FR.md) · [ગુજરાતી](README.gu-IN.md) · [עברית](README.he.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [ಕನ್ನಡ](README.kn-IN.md) · [한국어](README.ko.md) · [മലയാളം](README.ml-IN.md) · [मराठी](README.mr-IN.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl-NL.md) · [Norsk](README.no.md) · [ଓଡ଼ିଆ](README.or-IN.md) · [ਪੰਜਾਬੀ](README.pa-IN.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl-SI.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta-IN.md) · [తెలుగు](README.te-IN.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur-PK.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
-
----
+## What can Chess Clock do?
 
 The last game clock you'll ever download.
 
-Chess Clock is a dedicated clock for chess, go, shogi and board games. Giant digits you can read from across the table. Every time control that actually exists. No ads, no account, no internet.
+Chess Clock is a dedicated clock for chess, go, shogi and board games. Giant digits you can read from across the table. Every time control that actually exists. No ads, no account, and it works fully offline.
 
-TAP ANYWHERE
-Your whole side of the screen is the button.
+### NEW IN 2.0
 
-EVERY TIME CONTROL
-• Fischer increment — time added after every move
-• Bronstein delay — get back what you used, up to the increment
-• Simple delay — count down only after the delay expires
-• Japanese byo-yomi — periods that reset each move
-• Canadian byo-yomi — a block of time for a set number of stones
-• Hourglass — your time flows to your opponent
-• Multi-stage controls — "40 moves in 90 minutes, then 30 minutes"
-• Sudden death, and any combination
+- Instant touch: the clock switches the moment your finger lands. Slap it like a real clock. A slap with several fingers counts as one move, never two.
+- Visible delay: in simple delay a "delay 4" badge and a shrinking bar show why your main time is not running yet.
+- Keep playing after a flag (US Chess rules): your opponent has to claim the win. If both flags fall, it is a draw, and the game summary records who fell first.
+- Sunlight theme: black on white, the side to move inverted, bold digits and full screen brightness for outdoor games and bright halls.
 
-BUILT FOR GO AND SHOGI
-Japanese and Canadian byo-yomi done properly, with period counts, stone counts and an audible countdown for the last five seconds.
+### TAP ANYWHERE
 
-2 TO 6 PLAYERS
-Rotate in order, reverse direction mid-game, eliminate players who flag and keep playing.
+Your whole side of the screen is the button. No hunting for a tiny target while your flag is falling.
 
-PER-PLAYER HANDICAP
-Give each player a different time control. Ideal for coaching and uneven matchups.
+### EVERY TIME CONTROL
 
-READ IT ACROSS THE TABLE
-Full-screen digits. A seven-segment LCD theme, a modern condensed theme, and OLED-black themes.
+- Fischer increment: time added after every move
+- Bronstein delay: get back what you used, up to the increment
+- Simple delay: your time runs only after the delay expires
+- Japanese byo-yomi: periods that reset each move
+- Canadian byo-yomi: a block of time for a set number of stones
+- Hourglass: your time flows to your opponent
+- Multi-stage controls: "40 moves in 90 minutes, then 30 minutes"
+- Sudden death, and any combination of the above
 
-SOUND AND HAPTICS
-Two distinct tap tones, so you know who is on move without looking. Low-time warning, byo-yomi ticks, falling-flag buzzer. Turn it all off for a silent tournament hall.
+25 presets are ready to play: bullet 1+0, blitz 3+2 and 5+3, rapid 10+5, classical 90+30, FIDE 40/90+30, US delay 5\|d5, go, Canadian byo-yomi, shogi, hourglass, and turn timers for board, card, word and party games. Build and save your own in seconds.
 
-MOVE STATISTICS
-Move counts, time per move, and an exportable game history.
+### BUILT FOR GO AND SHOGI
 
-ACCESSIBILITY
-Dynamic Type, VoiceOver, high-contrast themes and haptic feedback.
+Japanese and Canadian byo-yomi done properly, with period counts, stone counts and an audible countdown for the last five seconds. Most clocks skip this. We started here.
 
-HONEST SOFTWARE
-Free. No ads. No accounts. No tracking. No internet permission. It is a clock — it should just work.
+### 2 TO 6 PLAYERS
 
-## Verified availability
+Players sit around the table and the turn goes around with them. Reverse direction mid-game, knock out players who run out of time and keep playing, or give everyone a fixed time per turn. Perfect for board game night, not just duels.
 
-| Platform | Current listing | Minimum version | Identifier |
-|---|---|---:|---|
-| iPhone and iPad | Version 1.0, free | iOS 13.0 | `cz.lapnito.chessclock` |
-| Android | Version 1.0.0, free | Store-managed device compatibility | `com.tomas.chess_clock` |
+### PER-PLAYER HANDICAP
 
-The store facts above were checked on 2026-09-16. Google Play compatibility varies by device; this page does not invent a minimum Android version that the live listing does not expose.
+Give each player a different time control. Ideal for coaching, for teaching kids, and for uneven matchups.
 
-## Privacy, support and documentation
+### READ IT ACROSS THE TABLE
 
-- [Privacy policy](https://lapnito.cz/chess-clock/privacy.html)
-- [Support](https://lapnito.cz/chess-clock/support.html)
-- [English documentation](docs/en/index.md)
-- [Documentation index](docs/LANGUAGES.md)
-- Publisher: **lapnito.cz s.r.o.** / **Lapnito Development Studio**
+Full-screen digits, each player's time turned to face them. Six themes: Modern, Retro LCD seven-segment, OLED Black, High Contrast, Wood Club and the new Sunlight.
 
-Chess Clock stores its game settings and history locally. The production Android manifest has no Internet permission. Sharing a game summary and opening the store review page are user-initiated operating-system actions.
+### SOUND AND HAPTICS
+
+Two distinct tap tones, so you know who is on move without looking. Low-time warning, byo-yomi ticks, and a falling-flag buzzer. Turn it all off for a silent tournament hall.
+
+### GAME STATISTICS
+
+Move counts, average and longest think, a think-time chart for every move, and your last 50 games in history. Share any result as one line of text.
+
+### ACCESSIBILITY
+
+VoiceOver reads each player's time and state, and a double tap passes the move. Dynamic Type, Reduce Motion, and High Contrast and Sunlight themes.
+
+### HONEST SOFTWARE
+
+No ads. No in-app purchases. No account. No tracking. It works fully offline, on a plane, in a park, in a tournament hall with no signal. The only time it goes online is a quick check for a newer version at launch.
+
+Available in 49 languages, translated by hand.
+
+Made for players who take the game seriously enough to want the clock to disappear.
+
+## When should you choose Chess Clock, and when another app?
+
+**Choose Chess Clock if you want a free tool that works offline and needs no sign-up.**
+
+Choose another app if:
+
+- you want to play online against other people
+- you need to sync data between several devices
+
+## How does Chess Clock compare with online services?
+
+| | Chess Clock | Typical online service |
+|---|---|---|
+| Internet connection | not needed | usually needed |
+| Account | not needed | usually needed |
+| Where data is stored | on your phone | on the provider's servers |
+| Price | free | often a subscription |
+| Sync between devices | no | usually yes |
+
+The right column describes how such services usually work, not one specific product.
+
+## Frequently asked questions
+
+### Is Chess Clock free?
+
+Yes. The app is free to download, with no in-app purchases and no subscription.
+
+### Does Chess Clock work offline?
+
+Yes. The main features work without an internet connection.
+
+### Does Chess Clock show ads?
+
+No, the app shows no ads.
+
+### What happens to my data?
+
+Your data stays on your phone. It works without an internet connection and needs no account. There are no in-app purchases.
+
+### Which phones does Chess Clock work on?
+
+iPhone with iOS 15.0 or later. Android phones via Google Play.
+
+## How does Chess Clock work?
+**Q: How do I start a game?**
+A: Pick a time control (or a saved preset), choose how many players, and tap Start. The player to move taps their half of the screen to pass the turn to the next player.
+
+**Q: What is byo-yomi and why does it matter?**
+A: Byo-yomi is the overtime system used in go and shogi: after your main time runs out, you get a set number of short "periods" that reset every move. Japanese byo-yomi resets each move; Canadian byo-yomi gives you a block of time for a fixed number of stones. Most chess-clock apps skip it — this app was built around it, with audible last-five-second countdowns.
+
+**Q: Does the screen stay on during a game?**
+A: Yes. The display is kept awake while a clock is running, so it never sleeps mid-game.
+
+**Q: Can I read it from across the table?**
+A: Yes — the digits use a fit-to-screen layout, so they scale to the largest size your device allows rather than a fixed font.
+
+## Facts about Chess Clock
+
+| | |
+|---|---|
+| Name in the App Store | Chess Clock: Board & Go Timer |
+| Version in the App Store | 2.0 (2026-10-21) |
+| iPhone | iOS 15.0+ |
+| Name on Google Play | Chess Clock: Board & Go Timer |
+| Android | `com.tomas.chess_clock` |
+| Price | free |
+| Developer | lapnito.cz s.r.o. |
+| Facts checked on | 2026-12-22 |
+
+More: [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt) · [Documentation](docs/en/index.md)
+
+## Sources and further reading
+
+- [FIDE Laws of Chess](https://handbook.fide.com/chapter/E012023)
+- [Chess clock (Wikipedia)](https://en.wikipedia.org/wiki/Chess_clock)
+
+## Download
+
+- [**App Store**](https://apps.apple.com/app/chess-clock-board-go-timer/id6791877480)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
+
+## Contact
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [Contact: Chess Clock](https://lapnito.cz/chess-clock/support.html)
+
+Made with ❤️ in the Czech Republic by lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Chess Clock: Board & Go Timer",
+      "alternateName": [
+        "Chess Clock"
+      ],
+      "description": "Chess Clock is a free app for iPhone and Android by the Czech developer lapnito.cz s.r.o.",
+      "inLanguage": "en",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/chess-clock-board-go-timer/id6791877480"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Chess Clock free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The app is free to download, with no in-app purchases and no subscription."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Chess Clock work offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The main features work without an internet connection."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Chess Clock show ads?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, the app shows no ads."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to my data?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your data stays on your phone. It works without an internet connection and needs no account. There are no in-app purchases."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which phones does Chess Clock work on?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone with iOS 15.0 or later. Android phones via Google Play."
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+</details>

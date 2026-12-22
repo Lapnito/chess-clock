@@ -1,85 +1,240 @@
-<div align="center">
+<p align="center"><img src="assets/logo.png" alt="Σκακιστικό ρολόι – Timer (Chess Clock)" width="120" height="120" /></p>
 
-<img src="assets/logo.png" alt="Σκακιστικό ρολόι – Timer" width="128" />
+# Σκακιστικό ρολόι – Timer (Chess Clock)
 
-# Σκακιστικό ρολόι – Timer
+<details>
+<summary>🌐 Ελληνικά · 45</summary>
 
-### Go, Shogi, Byo-yomi, Fischer
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Français](README.fr-CA.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl-NL.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl-SI.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · **Ελληνικά** · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.no.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar-SA.md) · [עברית](README.he.md) · [اردو](README.ur-PK.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn-BD.md) · [मराठी](README.mr-IN.md) · [ગુજરાતી](README.gu-IN.md) · [ਪੰਜਾਬੀ](README.pa-IN.md) · [தமிழ்](README.ta-IN.md) · [తెలుగు](README.te-IN.md) · [ಕನ್ನಡ](README.kn-IN.md) · [മലയാളം](README.ml-IN.md) · [ଓଡ଼ିଆ](README.or-IN.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
 
-Κάθε έλεγχος χρόνου που υπάρχει — Fischer, Bronstein, καθυστέρηση, byo-yomi, κλεψύδρα. Ψηφία που διαβάζονται σε όλο το τραπέζι. 2–6 παίκτες. Χωρίς διαφημίσεις.
+</details>
 
-[![App Store](https://img.shields.io/badge/App_Store-Download-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
-[![Google Play](https://img.shields.io/badge/Google_Play-Download-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
+## Τι είναι το Chess Clock;
 
-![Price](https://img.shields.io/badge/Price-Free-2A9D8F)
-![Offline](https://img.shields.io/badge/Use-Offline-264653)
-![Ads](https://img.shields.io/badge/Ads-None-E9C46A)
-![Players](https://img.shields.io/badge/Players-2--6-F4A261)
+Το Chess Clock είναι μια δωρεάν εφαρμογή για iPhone και Android από τον τσεχικό δημιουργό lapnito.cz s.r.o. Λειτουργεί χωρίς σύνδεση στο διαδίκτυο και δεν χρειάζεται λογαριασμό. Δεν υπάρχουν αγορές εντός εφαρμογής. Η εφαρμογή δεν εμφανίζει διαφημίσεις. Τα δεδομένα σας μένουν στο τηλέφωνό σας.
 
-</div>
+[**App Store**](https://apps.apple.com/app/chess-clock-board-go-timer/id6791877480) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
-[English canonical listing](README.md)
+## Τι μπορεί να κάνει το Chess Clock;
 
-**Languages:** [العربية](README.ar-SA.md) · [বাংলা](README.bn-BD.md) · [Català](README.ca.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de-DE.md) · [Ελληνικά](README.el.md) · [English (Australia)](README.en-AU.md) · [English (Canada)](README.en-CA.md) · [English (UK)](README.en-GB.md) · [English (US)](README.md) · [Español (España)](README.es-ES.md) · [Español (México)](README.es-MX.md) · [Suomi](README.fi.md) · [Français (Canada)](README.fr-CA.md) · [Français (France)](README.fr-FR.md) · [ગુજરાતી](README.gu-IN.md) · [עברית](README.he.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [ಕನ್ನಡ](README.kn-IN.md) · [한국어](README.ko.md) · [മലയാളം](README.ml-IN.md) · [मराठी](README.mr-IN.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl-NL.md) · [Norsk](README.no.md) · [ଓଡ଼ିଆ](README.or-IN.md) · [ਪੰਜਾਬੀ](README.pa-IN.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl-SI.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta-IN.md) · [తెలుగు](README.te-IN.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur-PK.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
+Το τελευταίο ρολόι παιχνιδιού που θα κατεβάσετε ποτέ.
 
----
+Το Σκακιστικό ρολόι είναι ένα αποκλειστικό ρολόι για σκάκι, go, shogi και επιτραπέζια. Τεράστια ψηφία που διαβάζονται από την άλλη άκρη του τραπεζιού. Κάθε έλεγχος χρόνου που όντως υπάρχει. Χωρίς διαφημίσεις, χωρίς λογαριασμό, και λειτουργεί πλήρως εκτός σύνδεσης.
 
-Το τελευταίο ρολόι παιχνιδιού που θα κατεβάσετε.
+### ΝΕΑ ΣΤΗΝ 2.0
 
-Ένα αποκλειστικό ρολόι για σκάκι, go, shogi και επιτραπέζια. Τεράστια ψηφία που διαβάζονται από την άλλη άκρη του τραπεζιού. Κάθε έλεγχος χρόνου που όντως υπάρχει. Χωρίς διαφημίσεις, χωρίς λογαριασμό, χωρίς Ίντερνετ.
+- Άμεσο άγγιγμα: το ρολόι αλλάζει τη στιγμή που ακουμπά το δάχτυλό σας. Χτυπήστε το σαν αληθινό ρολόι. Ένα χτύπημα με πολλά δάχτυλα μετράει ως μία κίνηση, ποτέ ως δύο.
+- Ορατή καθυστέρηση: στην απλή καθυστέρηση, μια ένδειξη «καθυστέρηση 4» και μια μπάρα που μικραίνει δείχνουν γιατί ο κύριος χρόνος σας δεν τρέχει ακόμη.
+- Συνεχίστε να παίζετε αφού πέσει η σημαία (κανόνες US Chess): ο αντίπαλός σας πρέπει να διεκδικήσει τη νίκη. Αν πέσουν και οι δύο σημαίες, η παρτίδα λήγει ισόπαλη και η σύνοψη καταγράφει ποιανού η σημαία έπεσε πρώτη.
+- Θέμα Sunlight: μαύρο σε λευκό, η πλευρά που έχει σειρά με ανεστραμμένα χρώματα, έντονα ψηφία και πλήρης φωτεινότητα οθόνης για παρτίδες σε εξωτερικό χώρο και φωτεινές αίθουσες.
 
-ΠΑΤΗΣΤΕ ΟΠΟΥΔΗΠΟΤΕ
-Ολόκληρη η πλευρά σας στην οθόνη είναι το κουμπί.
+### ΠΑΤΗΣΤΕ ΟΠΟΥΔΗΠΟΤΕ
 
-ΚΑΘΕ ΕΛΕΓΧΟΣ ΧΡΟΝΟΥ
-• Προσαύξηση Fischer — χρόνος μετά από κάθε κίνηση
-• Καθυστέρηση Bronstein — παίρνετε πίσω όσο χρησιμοποιήσατε, ως την προσαύξηση
-• Απλή καθυστέρηση — η αντίστροφη μέτρηση ξεκινά μετά την καθυστέρηση
-• Ιαπωνικό byo-yomi — περίοδοι που μηδενίζονται σε κάθε κίνηση
-• Καναδικό byo-yomi — ένα μπλοκ χρόνου για ορισμένο αριθμό πετρών
-• Κλεψύδρα — ο χρόνος σας ρέει στον αντίπαλο
-• Πολλαπλά στάδια — «40 κινήσεις σε 90 λεπτά, μετά 30 λεπτά»
-• Αιφνίδιος θάνατος και κάθε συνδυασμός
+Ολόκληρη η πλευρά σας στην οθόνη είναι το κουμπί. Δεν ψάχνετε έναν μικροσκοπικό στόχο ενώ πέφτει η σημαία σας.
 
-ΦΤΙΑΓΜΕΝΟ ΓΙΑ GO ΚΑΙ SHOGI
-Ιαπωνικό και καναδικό byo-yomi σωστά υλοποιημένα: μετρητής περιόδων, μετρητής πετρών και ηχητική αντίστροφη μέτρηση των τελευταίων πέντε δευτερολέπτων.
+### ΚΑΘΕ ΕΛΕΓΧΟΣ ΧΡΟΝΟΥ
 
-2 ΕΩΣ 6 ΠΑΙΚΤΕΣ
-Εναλλαγή με τη σειρά, αλλαγή κατεύθυνσης στη μέση, αποκλεισμός όποιου εξαντλήσει τον χρόνο και η παρτίδα συνεχίζεται.
+- Προσαύξηση Fischer: χρόνος που προστίθεται μετά από κάθε κίνηση
+- Καθυστέρηση Bronstein: παίρνετε πίσω όσο χρησιμοποιήσατε, έως την προσαύξηση
+- Απλή καθυστέρηση: ο χρόνος σας τρέχει μόνο αφού λήξει η καθυστέρηση
+- Ιαπωνικό byo-yomi: περίοδοι που ανανεώνονται σε κάθε κίνηση
+- Καναδικό byo-yomi: ένα μπλοκ χρόνου για ορισμένο αριθμό πετρών
+- Κλεψύδρα: ο χρόνος σας ρέει στον αντίπαλο
+- Έλεγχοι πολλών σταδίων: «40 κινήσεις σε 90 λεπτά, μετά 30 λεπτά»
+- Αιφνίδιος θάνατος και κάθε συνδυασμός των παραπάνω
 
-ΧΕΝΤΙΚΑΠ ΑΝΑ ΠΑΙΚΤΗ
-Διαφορετικός έλεγχος χρόνου για κάθε παίκτη. Ιδανικό για διδασκαλία και άνισες παρτίδες.
+25 έτοιμες ρυθμίσεις για άμεσο παιχνίδι: bullet 1+0, blitz 3+2 και 5+3, rapid 10+5, classical 90+30, FIDE 40/90+30, US delay 5\|d5, go, καναδικό byo-yomi, shogi, κλεψύδρα και χρονόμετρα γύρου για επιτραπέζια παιχνίδια, παιχνίδια καρτών, λέξεων και παρέας. Φτιάξτε και αποθηκεύστε τις δικές σας σε δευτερόλεπτα.
 
-ΕΥΑΝΑΓΝΩΣΤΟ ΑΠΟ ΜΑΚΡΙΑ
-Ψηφία σε πλήρη οθόνη. Θέμα LCD επτά τμημάτων, μοντέρνο στενό θέμα και μαύρα θέματα OLED.
+### ΦΤΙΑΓΜΕΝΟ ΓΙΑ GO ΚΑΙ SHOGI
 
-ΗΧΟΣ ΚΑΙ ΔΟΝΗΣΗ
-Δύο διαφορετικοί τόνοι — ακούτε ποιος παίζει χωρίς να κοιτάτε. Προειδοποίηση χαμηλού χρόνου, τικ byo-yomi και βομβητής. Όλα απενεργοποιούνται.
+Ιαπωνικό και καναδικό byo-yomi σωστά υλοποιημένα, με μετρητή περιόδων, μετρητή πετρών και ηχητική αντίστροφη μέτρηση στα τελευταία πέντε δευτερόλεπτα. Τα περισσότερα ρολόγια το παραλείπουν. Εμείς ξεκινήσαμε από εδώ.
 
-ΣΤΑΤΙΣΤΙΚΑ
-Αριθμός κινήσεων, χρόνος ανά κίνηση και ιστορικό με δυνατότητα εξαγωγής.
+### 2 ΕΩΣ 6 ΠΑΙΚΤΕΣ
 
-ΠΡΟΣΒΑΣΙΜΟΤΗΤΑ
-Dynamic Type, VoiceOver, θέματα υψηλής αντίθεσης και απτική ανάδραση.
+Οι παίκτες κάθονται γύρω από το τραπέζι και η σειρά γυρίζει μαζί τους. Αλλάξτε φορά στη μέση της παρτίδας, αποκλείστε όσους εξαντλούν τον χρόνο τους και συνεχίστε, ή δώστε σε όλους σταθερό χρόνο ανά γύρο. Ιδανικό για βραδιές επιτραπέζιων, όχι μόνο για μονομαχίες.
 
-ΤΙΜΙΟ ΛΟΓΙΣΜΙΚΟ
-Δωρεάν. Χωρίς διαφημίσεις. Χωρίς λογαριασμούς. Χωρίς παρακολούθηση. Χωρίς άδεια Ίντερνετ. Είναι ρολόι — απλώς πρέπει να δουλεύει.
+### ΧΕΝΤΙΚΑΠ ΑΝΑ ΠΑΙΚΤΗ
 
-## Verified availability
+Δώστε σε κάθε παίκτη διαφορετικό έλεγχο χρόνου. Ιδανικό για προπόνηση, για τη διδασκαλία παιδιών και για άνισες αναμετρήσεις.
 
-| Platform | Current listing | Minimum version | Identifier |
-|---|---|---:|---|
-| iPhone and iPad | Version 1.0, free | iOS 13.0 | `cz.lapnito.chessclock` |
-| Android | Version 1.0.0, free | Store-managed device compatibility | `com.tomas.chess_clock` |
+### ΕΥΑΝΑΓΝΩΣΤΟ ΑΠΟ ΜΑΚΡΙΑ
 
-The store facts above were checked on 2026-09-16. Google Play compatibility varies by device; this page does not invent a minimum Android version that the live listing does not expose.
+Ψηφία σε πλήρη οθόνη, με τον χρόνο κάθε παίκτη στραμμένο προς το μέρος του. Έξι θέματα: Modern, Retro LCD επτά τμημάτων, OLED Black, High Contrast, Wood Club και το νέο Sunlight.
 
-## Privacy, support and documentation
+### ΗΧΟΣ ΚΑΙ ΔΟΝΗΣΗ
 
-- [Privacy policy](https://lapnito.cz/chess-clock/privacy.html)
-- [Support](https://lapnito.cz/chess-clock/support.html)
-- [English documentation](docs/en/index.md)
-- [Documentation index](docs/LANGUAGES.md)
-- Publisher: **lapnito.cz s.r.o.** / **Lapnito Development Studio**
+Δύο διαφορετικοί τόνοι αγγίγματος, ώστε να ξέρετε ποιος παίζει χωρίς να κοιτάτε. Προειδοποίηση χαμηλού χρόνου, τικ byo-yomi και βομβητής πτώσης σημαίας. Απενεργοποιήστε τα όλα για μια σιωπηλή αίθουσα τουρνουά.
 
-Chess Clock stores its game settings and history locally. The production Android manifest has no Internet permission. Sharing a game summary and opening the store review page are user-initiated operating-system actions.
+### ΣΤΑΤΙΣΤΙΚΑ ΠΑΡΤΙΔΑΣ
+
+Αριθμός κινήσεων, μέσος και μεγαλύτερος χρόνος σκέψης, γράφημα χρόνου σκέψης για κάθε κίνηση και οι τελευταίες 50 παρτίδες σας στο ιστορικό. Μοιραστείτε οποιοδήποτε αποτέλεσμα ως μία γραμμή κειμένου.
+
+### ΠΡΟΣΒΑΣΙΜΟΤΗΤΑ
+
+Το VoiceOver διαβάζει τον χρόνο και την κατάσταση κάθε παίκτη, και ένα διπλό πάτημα δίνει τη σειρά. Dynamic Type, Μείωση κίνησης και τα θέματα High Contrast και Sunlight.
+
+### ΤΙΜΙΟ ΛΟΓΙΣΜΙΚΟ
+
+Χωρίς διαφημίσεις. Χωρίς αγορές εντός εφαρμογής. Χωρίς λογαριασμό. Χωρίς παρακολούθηση. Λειτουργεί πλήρως εκτός σύνδεσης, σε αεροπλάνο, σε πάρκο, σε αίθουσα τουρνουά χωρίς σήμα. Η μόνη φορά που συνδέεται στο Ίντερνετ είναι ένας γρήγορος έλεγχος για νεότερη έκδοση κατά την εκκίνηση.
+
+Διαθέσιμο σε 49 γλώσσες, μεταφρασμένο με το χέρι.
+
+Φτιαγμένο για παίκτες που παίρνουν το παιχνίδι αρκετά στα σοβαρά ώστε να θέλουν το ρολόι να εξαφανιστεί.
+
+## Πότε να επιλέξετε το Chess Clock και πότε άλλη εφαρμογή;
+
+**Επιλέξτε το Chess Clock αν θέλετε ένα δωρεάν εργαλείο που λειτουργεί εκτός σύνδεσης και χωρίς εγγραφή.**
+
+Επιλέξτε άλλη εφαρμογή αν:
+
+- θέλετε να παίζετε διαδικτυακά με άλλους
+- πρέπει να συγχρονίζετε δεδομένα μεταξύ πολλών συσκευών
+
+## Πώς συγκρίνεται το Chess Clock με τις διαδικτυακές υπηρεσίες;
+
+| | Chess Clock | Τυπική διαδικτυακή υπηρεσία |
+|---|---|---|
+| Σύνδεση στο διαδίκτυο | δεν χρειάζεται | συνήθως χρειάζεται |
+| Λογαριασμός | δεν χρειάζεται | συνήθως χρειάζεται |
+| Πού αποθηκεύονται τα δεδομένα | στο τηλέφωνό σας | στους διακομιστές του παρόχου |
+| Τιμή | δωρεάν | συχνά συνδρομή |
+| Συγχρονισμός μεταξύ συσκευών | όχι | συνήθως ναι |
+
+Η δεξιά στήλη περιγράφει πώς λειτουργούν συνήθως τέτοιες υπηρεσίες, όχι ένα συγκεκριμένο προϊόν.
+
+## Συχνές ερωτήσεις
+
+### Είναι δωρεάν το Chess Clock;
+
+Ναι. Η λήψη είναι δωρεάν, χωρίς αγορές εντός εφαρμογής και χωρίς συνδρομή.
+
+### Λειτουργεί το Chess Clock εκτός σύνδεσης;
+
+Ναι. Οι βασικές λειτουργίες δουλεύουν χωρίς σύνδεση στο διαδίκτυο.
+
+### Εμφανίζει διαφημίσεις το Chess Clock;
+
+Όχι, η εφαρμογή δεν εμφανίζει διαφημίσεις.
+
+### Τι γίνεται με τα δεδομένα μου;
+
+Τα δεδομένα σας μένουν στο τηλέφωνό σας. Λειτουργεί χωρίς σύνδεση στο διαδίκτυο και δεν χρειάζεται λογαριασμό. Δεν υπάρχουν αγορές εντός εφαρμογής.
+
+### Σε ποια τηλέφωνα λειτουργεί το Chess Clock;
+
+iPhone με iOS 15.0 ή νεότερο. Τηλέφωνα Android μέσω Google Play.
+
+## Στοιχεία για το Chess Clock
+
+| | |
+|---|---|
+| Όνομα στο App Store | Σκακιστικό ρολόι – Timer |
+| Έκδοση στο App Store | 2.0 (2026-10-21) |
+| iPhone | iOS 15.0+ |
+| Όνομα στο Google Play | Σκακιστικό ρολόι – Timer |
+| Android | `com.tomas.chess_clock` |
+| Τιμή | δωρεάν |
+| Δημιουργός | lapnito.cz s.r.o. |
+| Τα στοιχεία ελέγχθηκαν στις | 2026-12-22 |
+
+[Σκακιστικό ρολόι – Timer](docs/el/index.md)
+
+## Πηγές και περαιτέρω ανάγνωση
+
+- [FIDE Laws of Chess](https://handbook.fide.com/chapter/E012023)
+- [Chess clock (Wikipedia)](https://en.wikipedia.org/wiki/Chess_clock)
+
+## Λήψη
+
+- [**App Store**](https://apps.apple.com/app/chess-clock-board-go-timer/id6791877480)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
+
+[Περισσότερες τεχνικές λεπτομέρειες υπάρχουν στο αγγλικό README.](README.md)
+
+## Επικοινωνία
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [Επικοινωνία: Chess Clock](https://lapnito.cz/chess-clock/support.html)
+
+Φτιαγμένο με ❤️ στην Τσεχία από τη lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Σκακιστικό ρολόι – Timer",
+      "alternateName": [
+        "Chess Clock"
+      ],
+      "description": "Το Chess Clock είναι μια δωρεάν εφαρμογή για iPhone και Android από τον τσεχικό δημιουργό lapnito.cz s.r.o.",
+      "inLanguage": "el",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/chess-clock-board-go-timer/id6791877480"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "el",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Είναι δωρεάν το Chess Clock;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ναι. Η λήψη είναι δωρεάν, χωρίς αγορές εντός εφαρμογής και χωρίς συνδρομή."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Λειτουργεί το Chess Clock εκτός σύνδεσης;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ναι. Οι βασικές λειτουργίες δουλεύουν χωρίς σύνδεση στο διαδίκτυο."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Εμφανίζει διαφημίσεις το Chess Clock;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Όχι, η εφαρμογή δεν εμφανίζει διαφημίσεις."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Τι γίνεται με τα δεδομένα μου;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Τα δεδομένα σας μένουν στο τηλέφωνό σας. Λειτουργεί χωρίς σύνδεση στο διαδίκτυο και δεν χρειάζεται λογαριασμό. Δεν υπάρχουν αγορές εντός εφαρμογής."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Σε ποια τηλέφωνα λειτουργεί το Chess Clock;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone με iOS 15.0 ή νεότερο. Τηλέφωνα Android μέσω Google Play."
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+</details>

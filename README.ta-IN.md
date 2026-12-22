@@ -1,85 +1,240 @@
-<div align="center">
-
-<img src="assets/logo.png" alt="Chess Clock: Board & Go Timer" width="128" />
+<p align="center"><img src="assets/logo.png" alt="Chess Clock: Board &amp; Go Timer" width="120" height="120" /></p>
 
 # Chess Clock: Board & Go Timer
 
-### Shogi, Byo-yomi, Fischer, 2–6
+<details>
+<summary>🌐 தமிழ் · 45</summary>
 
-இருக்கும் ஒவ்வொரு நேரக் கட்டுப்பாடும் — ஃபிஷர், ப்ரோன்ஸ்டீன், தாமதம், ப்யோ-யோமி, மணல் கடிகாரம். மேசையின் மறுபுறத்திலிருந்தும் படிக்கக்கூடிய இலக்கங்கள். 2–6 வீரர்கள்.
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Français](README.fr-CA.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl-NL.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl-SI.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.no.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar-SA.md) · [עברית](README.he.md) · [اردو](README.ur-PK.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn-BD.md) · [मराठी](README.mr-IN.md) · [ગુજરાતી](README.gu-IN.md) · [ਪੰਜਾਬੀ](README.pa-IN.md) · **தமிழ்** · [తెలుగు](README.te-IN.md) · [ಕನ್ನಡ](README.kn-IN.md) · [മലയാളം](README.ml-IN.md) · [ଓଡ଼ିଆ](README.or-IN.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
 
-[![App Store](https://img.shields.io/badge/App_Store-Download-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
-[![Google Play](https://img.shields.io/badge/Google_Play-Download-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
+</details>
 
-![Price](https://img.shields.io/badge/Price-Free-2A9D8F)
-![Offline](https://img.shields.io/badge/Use-Offline-264653)
-![Ads](https://img.shields.io/badge/Ads-None-E9C46A)
-![Players](https://img.shields.io/badge/Players-2--6-F4A261)
+## Chess Clock என்றால் என்ன?
 
-</div>
+Chess Clock என்பது செக் டெவலப்பர் lapnito.cz s.r.o. உருவாக்கிய, iPhone மற்றும் Android சாதனங்களுக்கான இலவச செயலி. இது இணைய இணைப்பு இல்லாமல் இயங்கும், கணக்கு தேவையில்லை. செயலிக்குள் வாங்குதல்கள் இல்லை. செயலி விளம்பரங்களைக் காட்டாது. உங்கள் தரவு உங்கள் ஃபோனிலேயே இருக்கும்.
 
-[English canonical listing](README.md)
+[**App Store**](https://apps.apple.com/app/chess-clock-board-go-timer/id6791877480) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
-**Languages:** [العربية](README.ar-SA.md) · [বাংলা](README.bn-BD.md) · [Català](README.ca.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de-DE.md) · [Ελληνικά](README.el.md) · [English (Australia)](README.en-AU.md) · [English (Canada)](README.en-CA.md) · [English (UK)](README.en-GB.md) · [English (US)](README.md) · [Español (España)](README.es-ES.md) · [Español (México)](README.es-MX.md) · [Suomi](README.fi.md) · [Français (Canada)](README.fr-CA.md) · [Français (France)](README.fr-FR.md) · [ગુજરાતી](README.gu-IN.md) · [עברית](README.he.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [ಕನ್ನಡ](README.kn-IN.md) · [한국어](README.ko.md) · [മലയാളം](README.ml-IN.md) · [मराठी](README.mr-IN.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl-NL.md) · [Norsk](README.no.md) · [ଓଡ଼ିଆ](README.or-IN.md) · [ਪੰਜਾਬੀ](README.pa-IN.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl-SI.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta-IN.md) · [తెలుగు](README.te-IN.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur-PK.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
-
----
+## Chess Clock என்ன செய்யும்?
 
 நீங்கள் பதிவிறக்கும் கடைசி விளையாட்டு கடிகாரம்.
 
-சதுரங்கம், கோ, ஷோகி மற்றும் பலகை விளையாட்டுகளுக்கான தனிப்பட்ட கடிகாரம். மேசையின் மறுபுறத்திலிருந்து படிக்கக்கூடிய மிகப்பெரிய இலக்கங்கள். உண்மையில் இருக்கும் ஒவ்வொரு நேரக் கட்டுப்பாடும். விளம்பரம் இல்லை, கணக்கு இல்லை, இணையம் இல்லை.
+Chess Clock என்பது சதுரங்கம், கோ, ஷோகி மற்றும் பலகை விளையாட்டுகளுக்கான தனிப்பட்ட கடிகாரம். மேசையின் மறுபுறத்திலிருந்தும் படிக்கக்கூடிய பெரிய இலக்கங்கள். உண்மையில் இருக்கும் ஒவ்வொரு நேரக் கட்டுப்பாடும். விளம்பரம் இல்லை, கணக்கு இல்லை, முழுமையாக ஆஃப்லைனில் இயங்குகிறது.
 
-எங்கு வேண்டுமானாலும் தட்டவும்
-திரையின் உங்கள் பக்கம் முழுவதும் பொத்தான்.
+### 2.0-இல் புதியவை
 
-ஒவ்வொரு நேரக் கட்டுப்பாடும்
-• ஃபிஷர் அதிகரிப்பு — ஒவ்வொரு நகர்விற்குப் பிறகும் நேரம்
-• ப்ரோன்ஸ்டீன் தாமதம் — பயன்படுத்தியதைத் திரும்பப் பெறுங்கள்
-• எளிய தாமதம் — தாமதம் முடிந்த பின்பே எண்ணிக்கை
-• ஜப்பானிய ப்யோ-யோமி — ஒவ்வொரு நகர்விலும் மீட்டமைக்கப்படும் காலங்கள்
-• கனடிய ப்யோ-யோமி — குறிப்பிட்ட கற்களுக்கு ஒரு நேரத் தொகுதி
-• மணல் கடிகாரம் — உங்கள் நேரம் எதிராளிக்குப் பாய்கிறது
-• பல நிலைகள் — "90 நிமிடங்களில் 40 நகர்வுகள், பின் 30 நிமிடங்கள்"
-• சடன் டெத் மற்றும் எந்த கலவையும்
+- உடனடித் தொடுதல்: விரல் படும் கணமே கடிகாரம் மாறுகிறது. நிஜக் கடிகாரம் போல அடிக்கலாம். பல விரல்களால் அடித்தாலும் அது ஒரே நகர்வுதான், ஒருபோதும் இரண்டல்ல.
+- தெரியும் தாமதம்: எளிய தாமதத்தில், மீதமுள்ள தாமதத்தைக் காட்டும் பேட்ஜும் சுருங்கும் பட்டையும் முதன்மை நேரம் ஏன் இன்னும் ஓடவில்லை எனக் காட்டுகின்றன.
+- நேரம் முடிந்து கொடி விழுந்த பிறகும் ஆட்டத்தைத் தொடரலாம் (US Chess விதிகள்): வெற்றியை எதிராளிதான் கோர வேண்டும். இருவரின் கொடியும் விழுந்தால் (இருவருக்கும் நேரம் முடிந்தால்) ஆட்டம் சமநிலை; யாருடைய நேரம் முதலில் முடிந்தது என ஆட்டச் சுருக்கம் பதிவு செய்யும்.
+- Sunlight தீம்: வெள்ளையில் கருப்பு, நகர்த்த வேண்டியவரின் பக்கம் தலைகீழ் வண்ணத்தில், தடித்த இலக்கங்கள், முழுத் திரை ஒளிர்வு — வெளியிலும் பிரகாசமான அரங்குகளிலும் ஆட.
 
-கோ மற்றும் ஷோகிக்காக
-ஜப்பானிய மற்றும் கனடிய ப்யோ-யோமி சரியாக: கால எண்ணிக்கை, கல் எண்ணிக்கை மற்றும் கடைசி ஐந்து வினாடிகளுக்கான ஒலி எண்ணிக்கை.
+### எங்கு வேண்டுமானாலும் தட்டவும்
 
-2 முதல் 6 வீரர்கள்
-வரிசையில் சுழற்சி, விளையாட்டின் நடுவே திசை மாற்றம், நேரம் முடிந்தவரைத் தவிர்த்து தொடரும்.
+திரையின் உங்கள் பக்கம் முழுவதும் பொத்தான். நேரம் முடியப்போகும்போது சிறிய பொத்தானைத் தேட வேண்டியதில்லை.
 
-வீரர் வாரியாக ஹேண்டிகேப்
-ஒவ்வொரு வீரருக்கும் வெவ்வேறு நேரக் கட்டுப்பாடு. கற்பித்தலுக்கு ஏற்றது.
+### ஒவ்வொரு நேரக் கட்டுப்பாடும்
 
-தொலைவிலிருந்து படிக்கலாம்
-முழுத் திரை இலக்கங்கள். ஏழு-பிரிவு LCD தீம், நவீன குறுகிய தீம் மற்றும் OLED கருப்பு தீம்கள்.
+- ஃபிஷர் அதிகரிப்பு: ஒவ்வொரு நகர்விற்குப் பிறகும் நேரம் சேர்க்கப்படும்
+- ப்ரோன்ஸ்டீன் தாமதம்: பயன்படுத்தியது திரும்பக் கிடைக்கும், அதிகரிப்பு வரை
+- எளிய தாமதம்: தாமதம் முடிந்த பின்பே உங்கள் நேரம் ஓடும்
+- ஜப்பானிய byo-yomi: ஒவ்வொரு நகர்விலும் மீட்டமைக்கப்படும் காலங்கள்
+- கனடிய byo-yomi: குறிப்பிட்ட கற்களுக்கு ஒரு நேரத் தொகுதி
+- மணல் கடிகாரம்: உங்கள் நேரம் எதிராளிக்குப் பாய்கிறது
+- பல நிலைக் கட்டுப்பாடுகள்: "90 நிமிடங்களில் 40 நகர்வுகள், பின் 30 நிமிடங்கள்"
+- சடன் டெத், மற்றும் மேற்கண்டவற்றின் எந்தக் கலவையும்
 
-ஒலி மற்றும் அதிர்வு
-இரண்டு வெவ்வேறு தட்டு ஒலிகள் — பார்க்காமலேயே யாருடைய முறை எனத் தெரியும். அனைத்தையும் அணைக்கலாம்.
+25 முன்னமைவுகள் விளையாடத் தயார்: bullet 1+0, blitz 3+2 மற்றும் 5+3, rapid 10+5, classical 90+30, FIDE 40/90+30, US delay 5\|d5, கோ, கனடிய byo-yomi, ஷோகி, மணல் கடிகாரம், மேலும் பலகை, சீட்டு, சொல் மற்றும் பார்ட்டி விளையாட்டுகளுக்கான முறை டைமர்கள். சொந்த முன்னமைவுகளை நொடிகளில் உருவாக்கிச் சேமிக்கலாம்.
 
-புள்ளிவிவரங்கள்
-நகர்வுகளின் எண்ணிக்கை, ஒரு நகர்விற்கான நேரம் மற்றும் ஏற்றுமதி செய்யக்கூடிய வரலாறு.
+### கோ மற்றும் ஷோகிக்காக
 
-அணுகல்தன்மை
-Dynamic Type, VoiceOver, உயர் மாறுபாடு தீம்கள் மற்றும் அதிர்வு பின்னூட்டம்.
+ஜப்பானிய மற்றும் கனடிய byo-yomi சரியான முறையில்: கால எண்ணிக்கை, கல் எண்ணிக்கை மற்றும் கடைசி ஐந்து வினாடிகளுக்குக் கேட்கக்கூடிய கவுண்ட்டவுன். பெரும்பாலான கடிகாரங்கள் இதைத் தவிர்க்கின்றன. நாங்கள் இங்கிருந்துதான் தொடங்கினோம்.
 
-நேர்மையான மென்பொருள்
-இலவசம். விளம்பரம் இல்லை. கணக்கு இல்லை. கண்காணிப்பு இல்லை. இணைய அனுமதி இல்லை.
+### 2 முதல் 6 வீரர்கள்
 
-## Verified availability
+வீரர்கள் மேசையைச் சுற்றி அமர்கிறார்கள், முறை அவர்களுடன் சுற்றி வருகிறது. நடுவே திசையை மாற்றலாம், நேரம் முடிந்தவர்களை வெளியேற்றித் தொடரலாம், அல்லது அனைவருக்கும் ஒவ்வொரு முறைக்கும் நிலையான நேரம் தரலாம். இருவர் மோதலுக்கு மட்டுமல்ல, பலகை விளையாட்டு இரவுக்கும் ஏற்றது.
 
-| Platform | Current listing | Minimum version | Identifier |
-|---|---|---:|---|
-| iPhone and iPad | Version 1.0, free | iOS 13.0 | `cz.lapnito.chessclock` |
-| Android | Version 1.0.0, free | Store-managed device compatibility | `com.tomas.chess_clock` |
+### வீரர் வாரியாக ஹேண்டிகேப்
 
-The store facts above were checked on 2026-09-16. Google Play compatibility varies by device; this page does not invent a minimum Android version that the live listing does not expose.
+ஒவ்வொருவருக்கும் வெவ்வேறு நேரக் கட்டுப்பாடு. பயிற்சிக்கும், குழந்தைகளுக்குக் கற்பிக்கவும், சமமற்ற போட்டிகளுக்கும் ஏற்றது.
 
-## Privacy, support and documentation
+### தொலைவிலிருந்து படிக்கலாம்
 
-- [Privacy policy](https://lapnito.cz/chess-clock/privacy.html)
-- [Support](https://lapnito.cz/chess-clock/support.html)
-- [English documentation](docs/en/index.md)
-- [Documentation index](docs/LANGUAGES.md)
-- Publisher: **lapnito.cz s.r.o.** / **Lapnito Development Studio**
+முழுத் திரை இலக்கங்கள், ஒவ்வொருவரின் நேரமும் அவரை நோக்கியபடி. ஆறு தீம்கள்: Modern, Retro LCD ஏழு-பிரிவு, OLED Black, High Contrast, Wood Club மற்றும் புதிய Sunlight.
 
-Chess Clock stores its game settings and history locally. The production Android manifest has no Internet permission. Sharing a game summary and opening the store review page are user-initiated operating-system actions.
+### ஒலி மற்றும் அதிர்வு
+
+இரண்டு வெவ்வேறு தட்டு ஒலிகள் — பார்க்காமலேயே யாருடைய முறை எனத் தெரியும். குறைந்த நேர எச்சரிக்கை, byo-yomi டிக் ஒலிகள், நேரம் முடிந்து கொடி விழும்போது பஸர். அமைதியான போட்டி அரங்கிற்காக அனைத்தையும் அணைக்கலாம்.
+
+### ஆட்டப் புள்ளிவிவரங்கள்
+
+நகர்வுகளின் எண்ணிக்கை, சராசரி மற்றும் மிக நீண்ட யோசனை நேரம், ஒவ்வொரு நகர்விற்கும் யோசனை நேர வரைபடம், வரலாற்றில் உங்கள் கடைசி 50 ஆட்டங்கள். எந்த முடிவையும் ஒரு வரி உரையாகப் பகிரலாம்.
+
+### அணுகல்தன்மை
+
+VoiceOver ஒவ்வொரு வீரரின் நேரத்தையும் நிலையையும் படிக்கிறது, இருமுறை தட்டினால் முறை அடுத்தவருக்குச் செல்லும். Dynamic Type, Reduce Motion, மற்றும் High Contrast, Sunlight தீம்கள்.
+
+### நேர்மையான மென்பொருள்
+
+விளம்பரம் இல்லை. செயலிக்குள் வாங்குதல் இல்லை. கணக்கு இல்லை. கண்காணிப்பு இல்லை. விமானத்திலும், பூங்காவிலும், சிக்னல் இல்லாத போட்டி அரங்கிலும் முழுமையாக ஆஃப்லைனில் இயங்குகிறது. தொடங்கும்போது புதிய பதிப்பு உள்ளதா என்ற சிறு சரிபார்ப்புக்கு மட்டுமே இது ஆன்லைனுக்குச் செல்கிறது.
+
+49 மொழிகளில், கையால் மொழிபெயர்க்கப்பட்டது.
+
+கடிகாரமே மறைந்துவிட வேண்டும் என விரும்பும் அளவுக்கு ஆட்டத்தைத் தீவிரமாக எடுக்கும் வீரர்களுக்காக.
+
+## Chess Clock செயலியை எப்போது தேர்வு செய்வது, வேறு செயலியை எப்போது?
+
+**ஆஃப்லைனிலும் பதிவு இல்லாமலும் இயங்கும் இலவச கருவி வேண்டுமெனில் Chess Clock தேர்வு செய்யுங்கள்.**
+
+வேறு செயலியைத் தேர்வு செய்யுங்கள்:
+
+- மற்றவர்களுக்கு எதிராக ஆன்லைனில் விளையாட விரும்பினால்
+- பல சாதனங்களுக்கிடையே தரவை ஒத்திசைக்க வேண்டுமெனில்
+
+## Chess Clock ஆன்லைன் சேவைகளிலிருந்து எப்படி வேறுபடுகிறது?
+
+| | Chess Clock | வழக்கமான ஆன்லைன் சேவை |
+|---|---|---|
+| இணைய இணைப்பு | தேவையில்லை | பொதுவாகத் தேவை |
+| கணக்கு | தேவையில்லை | பொதுவாகத் தேவை |
+| தரவு சேமிக்கப்படும் இடம் | உங்கள் ஃபோனில் | சேவை வழங்குநரின் சர்வர்களில் |
+| விலை | இலவசம் | பெரும்பாலும் சந்தா |
+| சாதனங்களுக்கிடையே ஒத்திசைவு | இல்லை | பொதுவாக ஆம் |
+
+வலது நெடுவரிசை இத்தகைய சேவைகள் பொதுவாக எப்படி இயங்குகின்றன என்பதை விவரிக்கிறது, ஒரு குறிப்பிட்ட தயாரிப்பை அல்ல.
+
+## அடிக்கடி கேட்கப்படும் கேள்விகள்
+
+### Chess Clock இலவசமா?
+
+ஆம். பதிவிறக்கம் இலவசம்; செயலிக்குள் வாங்குதலும் சந்தாவும் இல்லை.
+
+### Chess Clock ஆஃப்லைனில் இயங்குமா?
+
+ஆம். முக்கிய அம்சங்கள் இணைய இணைப்பு இல்லாமல் இயங்கும்.
+
+### Chess Clock விளம்பரங்களைக் காட்டுமா?
+
+இல்லை, செயலி விளம்பரங்களைக் காட்டாது.
+
+### என் தரவுக்கு என்ன ஆகும்?
+
+உங்கள் தரவு உங்கள் ஃபோனிலேயே இருக்கும். இது இணைய இணைப்பு இல்லாமல் இயங்கும், கணக்கு தேவையில்லை. செயலிக்குள் வாங்குதல்கள் இல்லை.
+
+### Chess Clock எந்த ஃபோன்களில் இயங்கும்?
+
+iOS 15.0 அல்லது புதிய பதிப்பு கொண்ட iPhone. Google Play வழியாக Android ஃபோன்கள்.
+
+## Chess Clock பற்றிய தகவல்கள்
+
+| | |
+|---|---|
+| App Store-இல் பெயர் | Chess Clock: Board & Go Timer |
+| App Store-இல் பதிப்பு | 2.0 (2026-10-21) |
+| iPhone | iOS 15.0+ |
+| Google Play-இல் பெயர் | Chess Clock: Board & Go Timer |
+| Android | `com.tomas.chess_clock` |
+| விலை | இலவசம் |
+| டெவலப்பர் | lapnito.cz s.r.o. |
+| தகவல்கள் சரிபார்க்கப்பட்ட தேதி | 2026-12-22 |
+
+[Chess Clock: Board & Go Timer](docs/ta-IN/index.md)
+
+## ஆதாரங்களும் கூடுதல் வாசிப்பும்
+
+- [FIDE Laws of Chess](https://handbook.fide.com/chapter/E012023)
+- [Chess clock (Wikipedia)](https://en.wikipedia.org/wiki/Chess_clock)
+
+## பதிவிறக்கம்
+
+- [**App Store**](https://apps.apple.com/app/chess-clock-board-go-timer/id6791877480)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
+
+[மேலும் தொழில்நுட்ப விவரங்கள் ஆங்கில README-இல் உள்ளன.](README.md)
+
+## தொடர்பு
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [தொடர்பு: Chess Clock](https://lapnito.cz/chess-clock/support.html)
+
+lapnito.cz s.r.o. செக் குடியரசில் ❤️ உடன் உருவாக்கியது
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Chess Clock: Board & Go Timer",
+      "alternateName": [
+        "Chess Clock"
+      ],
+      "description": "Chess Clock என்பது செக் டெவலப்பர் lapnito.cz s.r.o. உருவாக்கிய, iPhone மற்றும் Android சாதனங்களுக்கான இலவச செயலி.",
+      "inLanguage": "ta",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/chess-clock-board-go-timer/id6791877480"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "ta",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Chess Clock இலவசமா?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ஆம். பதிவிறக்கம் இலவசம்; செயலிக்குள் வாங்குதலும் சந்தாவும் இல்லை."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Chess Clock ஆஃப்லைனில் இயங்குமா?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ஆம். முக்கிய அம்சங்கள் இணைய இணைப்பு இல்லாமல் இயங்கும்."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Chess Clock விளம்பரங்களைக் காட்டுமா?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "இல்லை, செயலி விளம்பரங்களைக் காட்டாது."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "என் தரவுக்கு என்ன ஆகும்?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "உங்கள் தரவு உங்கள் ஃபோனிலேயே இருக்கும். இது இணைய இணைப்பு இல்லாமல் இயங்கும், கணக்கு தேவையில்லை. செயலிக்குள் வாங்குதல்கள் இல்லை."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Chess Clock எந்த ஃபோன்களில் இயங்கும்?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 15.0 அல்லது புதிய பதிப்பு கொண்ட iPhone. Google Play வழியாக Android ஃபோன்கள்."
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+</details>

@@ -1,85 +1,240 @@
-<div align="center">
+<p align="center"><img src="assets/logo.png" alt="นาฬิกาหมากรุก – ตัวจับเวลา (Chess Clock)" width="120" height="120" /></p>
 
-<img src="assets/logo.png" alt="นาฬิกาหมากรุก – ตัวจับเวลา" width="128" />
+# นาฬิกาหมากรุก – ตัวจับเวลา (Chess Clock)
 
-# นาฬิกาหมากรุก – ตัวจับเวลา
+<details>
+<summary>🌐 ไทย · 45</summary>
 
-### โกะ โชงิ เบียวโยมิ ฟิชเชอร์
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de-DE.md) · [Español](README.es-ES.md) · [Français](README.fr-CA.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl-NL.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl-SI.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.no.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar-SA.md) · [עברית](README.he.md) · [اردو](README.ur-PK.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn-BD.md) · [मराठी](README.mr-IN.md) · [ગુજરાતી](README.gu-IN.md) · [ਪੰਜਾਬੀ](README.pa-IN.md) · [தமிழ்](README.ta-IN.md) · [తెలుగు](README.te-IN.md) · [ಕನ್ನಡ](README.kn-IN.md) · [മലയാളം](README.ml-IN.md) · [ଓଡ଼ିଆ](README.or-IN.md) · **ไทย** · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
 
-ทุกระบบควบคุมเวลาที่มีอยู่จริง — ฟิชเชอร์ บรอนสไตน์ หน่วงเวลา เบียวโยมิ นาฬิกาทราย ตัวเลขที่อ่านได้ทั้งโต๊ะ 2–6 คน ออฟไลน์ ไม่มีโฆษณา
+</details>
 
-[![App Store](https://img.shields.io/badge/App_Store-Download-0D96F6?logo=app-store&logoColor=white)](https://apps.apple.com/us/app/chess-clock-board-go-timer/id6791877480)
-[![Google Play](https://img.shields.io/badge/Google_Play-Download-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
+## Chess Clock คืออะไร?
 
-![Price](https://img.shields.io/badge/Price-Free-2A9D8F)
-![Offline](https://img.shields.io/badge/Use-Offline-264653)
-![Ads](https://img.shields.io/badge/Ads-None-E9C46A)
-![Players](https://img.shields.io/badge/Players-2--6-F4A261)
+Chess Clock เป็นแอปฟรีสำหรับ iPhone และ Android จากผู้พัฒนาชาวเช็ก lapnito.cz s.r.o. ใช้งานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ตและไม่ต้องมีบัญชี ไม่มีการซื้อภายในแอป แอปไม่แสดงโฆษณา ข้อมูลของคุณอยู่ในโทรศัพท์ของคุณ โกะ โชงิ เบียวโยมิ ฟิชเชอร์
 
-</div>
+[**App Store**](https://apps.apple.com/app/chess-clock-board-go-timer/id6791877480) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
 
-[English canonical listing](README.md)
-
-**Languages:** [العربية](README.ar-SA.md) · [বাংলা](README.bn-BD.md) · [Català](README.ca.md) · [Čeština](README.cs.md) · [Dansk](README.da.md) · [Deutsch](README.de-DE.md) · [Ελληνικά](README.el.md) · [English (Australia)](README.en-AU.md) · [English (Canada)](README.en-CA.md) · [English (UK)](README.en-GB.md) · [English (US)](README.md) · [Español (España)](README.es-ES.md) · [Español (México)](README.es-MX.md) · [Suomi](README.fi.md) · [Français (Canada)](README.fr-CA.md) · [Français (France)](README.fr-FR.md) · [ગુજરાતી](README.gu-IN.md) · [עברית](README.he.md) · [हिन्दी](README.hi.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Bahasa Indonesia](README.id.md) · [Italiano](README.it.md) · [日本語](README.ja.md) · [ಕನ್ನಡ](README.kn-IN.md) · [한국어](README.ko.md) · [മലയാളം](README.ml-IN.md) · [मराठी](README.mr-IN.md) · [Bahasa Melayu](README.ms.md) · [Nederlands](README.nl-NL.md) · [Norsk](README.no.md) · [ଓଡ଼ିଆ](README.or-IN.md) · [ਪੰਜਾਬੀ](README.pa-IN.md) · [Polski](README.pl.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Română](README.ro.md) · [Русский](README.ru.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl-SI.md) · [Svenska](README.sv.md) · [தமிழ்](README.ta-IN.md) · [తెలుగు](README.te-IN.md) · [ไทย](README.th.md) · [Türkçe](README.tr.md) · [Українська](README.uk.md) · [اردو](README.ur-PK.md) · [Tiếng Việt](README.vi.md) · [简体中文](README.zh-Hans.md) · [繁體中文](README.zh-Hant.md)
-
----
+## Chess Clock ทำอะไรได้บ้าง?
 
 นาฬิกาเกมเรือนสุดท้ายที่คุณจะดาวน์โหลด
 
-นาฬิกาเฉพาะทางสำหรับหมากรุก โกะ โชงิ และเกมกระดาน ตัวเลขขนาดใหญ่ที่อ่านได้จากอีกฝั่งของโต๊ะ ครบทุกระบบควบคุมเวลาที่มีอยู่จริง ไม่มีโฆษณา ไม่ต้องมีบัญชี ไม่ต้องใช้อินเทอร์เน็ต
+นาฬิกาหมากรุกคือนาฬิกาเฉพาะทางสำหรับหมากรุก โกะ โชงิ และเกมกระดาน ตัวเลขขนาดใหญ่ที่อ่านได้จากอีกฝั่งของโต๊ะ ครบทุกระบบควบคุมเวลาที่มีอยู่จริง ไม่มีโฆษณา ไม่ต้องมีบัญชี และทำงานแบบออฟไลน์ได้เต็มรูปแบบ
 
-แตะตรงไหนก็ได้
-ครึ่งจอฝั่งของคุณคือปุ่มทั้งหมด
+### ใหม่ในเวอร์ชัน 2.0
 
-ทุกระบบควบคุมเวลา
-• ฟิชเชอร์ — เพิ่มเวลาหลังทุกตาเดิน
-• บรอนสไตน์ — คืนเวลาที่ใช้ไป สูงสุดเท่าเวลาที่เพิ่ม
-• หน่วงแบบง่าย — เริ่มนับถอยหลังหลังหมดเวลาหน่วง
-• เบียวโยมิญี่ปุ่น — รอบเวลาที่รีเซ็ตทุกตาเดิน
-• เบียวโยมิแคนาดา — เวลาก้อนเดียวสำหรับจำนวนหมากที่กำหนด
-• นาฬิกาทราย — เวลาของคุณไหลไปหาคู่แข่ง
-• หลายช่วง — "40 ตาใน 90 นาที จากนั้น 30 นาที"
-• ซัดเดนเดธ และทุกการผสมผสาน
+- สัมผัสทันที: นาฬิกาสลับฝั่งทันทีที่นิ้วแตะลงบนจอ ตบได้เหมือนนาฬิกาจริง การตบด้วยหลายนิ้วนับเป็นหนึ่งตาเดิน ไม่มีทางกลายเป็นสอง
+- เห็นเวลาหน่วงชัดเจน: ในโหมดหน่วงแบบง่าย ป้าย "หน่วง 4" และแถบที่หดลงเรื่อย ๆ จะบอกว่าทำไมเวลาหลักของคุณยังไม่เริ่มเดิน
+- เล่นต่อได้หลังหมดเวลา (กติกา US Chess): คู่แข่งต้องเป็นฝ่ายเรียกร้องชัยชนะเอง หากหมดเวลาทั้งสองฝ่าย ถือว่าเสมอ และสรุปเกมจะบันทึกว่าใครหมดเวลาก่อน
+- ธีม Sunlight: ตัวดำบนพื้นขาว ฝั่งที่ถึงตาเดินแสดงสีกลับ ตัวเลขหนา และความสว่างหน้าจอเต็มที่ สำหรับเกมกลางแจ้งและห้องแข่งที่สว่างจ้า
 
-สร้างมาเพื่อโกะและโชงิ
-เบียวโยมิญี่ปุ่นและแคนาดาทำอย่างถูกต้อง พร้อมนับรอบ นับหมาก และเสียงนับถอยหลังห้าวินาทีสุดท้าย
+### แตะตรงไหนก็ได้
 
-2 ถึง 6 คน
-หมุนตามลำดับ สลับทิศกลางเกม ข้ามคนที่หมดเวลาแล้วเล่นต่อ
+ครึ่งจอฝั่งของคุณคือปุ่มทั้งหมด ไม่ต้องควานหาปุ่มเล็ก ๆ ขณะที่เวลากำลังจะหมด
 
-ต่อเวลาแยกรายคน
-กำหนดระบบเวลาต่างกันให้แต่ละคน เหมาะกับการสอนและคู่ที่ฝีมือต่างกัน
+### ทุกระบบควบคุมเวลา
 
-อ่านได้จากไกล
-ตัวเลขเต็มจอ ธีม LCD เจ็ดส่วน ธีมทันสมัยแบบแคบ และธีมดำสำหรับ OLED
+- เพิ่มเวลาแบบฟิชเชอร์: เพิ่มเวลาหลังทุกตาเดิน
+- หน่วงแบบบรอนสไตน์: ได้เวลาที่ใช้ไปคืน สูงสุดเท่าเวลาที่เพิ่ม
+- หน่วงแบบง่าย: เวลาของคุณจะเริ่มเดินหลังหมดเวลาหน่วงเท่านั้น
+- byo-yomi แบบญี่ปุ่น: รอบเวลาที่รีเซ็ตทุกตาเดิน
+- byo-yomi แบบแคนาดา: เวลาหนึ่งก้อนสำหรับจำนวนหมากที่กำหนด
+- นาฬิกาทราย: เวลาของคุณไหลไปหาคู่แข่ง
+- ควบคุมเวลาหลายช่วง: "40 ตาใน 90 นาที จากนั้น 30 นาที"
+- ซัดเดนเดธ และทุกการผสมผสานของข้างต้น
 
-เสียงและการสั่น
-เสียงแตะสองแบบ รู้ได้ว่าถึงตาใครโดยไม่ต้องมอง เตือนเวลาใกล้หมด เสียงติ๊กเบียวโยมิ และเสียงหมดเวลา ปิดได้ทั้งหมด
+พรีเซ็ต 25 แบบพร้อมเล่นทันที: bullet 1+0, blitz 3+2 และ 5+3, rapid 10+5, classical 90+30, FIDE 40/90+30, US delay 5\|d5, โกะ, byo-yomi แบบแคนาดา, โชงิ, นาฬิกาทราย และตัวจับเวลาต่อตาสำหรับเกมกระดาน เกมไพ่ เกมคำศัพท์ และปาร์ตี้เกม สร้างและบันทึกแบบของคุณเองได้ในไม่กี่วินาที
 
-สถิติ
-จำนวนตาเดิน เวลาต่อตา และประวัติเกมที่ส่งออกได้
+### สร้างมาเพื่อโกะและโชงิ
 
-การเข้าถึง
-Dynamic Type, VoiceOver, ธีมคอนทราสต์สูง และการตอบสนองแบบสัมผัส
+byo-yomi แบบญี่ปุ่นและแคนาดาทำอย่างถูกต้อง พร้อมนับรอบ นับหมาก และเสียงนับถอยหลังห้าวินาทีสุดท้าย นาฬิกาส่วนใหญ่ข้ามเรื่องนี้ไป แต่เราเริ่มต้นจากตรงนี้
 
-ซอฟต์แวร์ที่ซื่อสัตย์
-ฟรี ไม่มีโฆษณา ไม่มีบัญชี ไม่มีการติดตาม ไม่ขอสิทธิ์อินเทอร์เน็ต มันคือนาฬิกา — แค่ควรทำงานได้ดี
+### 2 ถึง 6 คน
 
-## Verified availability
+ผู้เล่นนั่งล้อมโต๊ะ และตาเดินจะวนไปตามที่นั่ง สลับทิศทางกลางเกมได้ ตัดผู้เล่นที่หมดเวลาออกแล้วเล่นต่อ หรือให้ทุกคนมีเวลาคงที่ต่อตา เหมาะกับคืนเล่นบอร์ดเกม ไม่ใช่แค่การดวลตัวต่อตัว
 
-| Platform | Current listing | Minimum version | Identifier |
-|---|---|---:|---|
-| iPhone and iPad | Version 1.0, free | iOS 13.0 | `cz.lapnito.chessclock` |
-| Android | Version 1.0.0, free | Store-managed device compatibility | `com.tomas.chess_clock` |
+### แต้มต่อเวลารายคน
 
-The store facts above were checked on 2026-09-16. Google Play compatibility varies by device; this page does not invent a minimum Android version that the live listing does not expose.
+กำหนดระบบเวลาต่างกันให้แต่ละคน เหมาะสำหรับการโค้ช การสอนเด็ก และคู่ที่ฝีมือต่างกัน
 
-## Privacy, support and documentation
+### อ่านได้จากอีกฝั่งโต๊ะ
 
-- [Privacy policy](https://lapnito.cz/chess-clock/privacy.html)
-- [Support](https://lapnito.cz/chess-clock/support.html)
-- [English documentation](docs/en/index.md)
-- [Documentation index](docs/LANGUAGES.md)
-- Publisher: **lapnito.cz s.r.o.** / **Lapnito Development Studio**
+ตัวเลขเต็มจอ เวลาของผู้เล่นแต่ละคนหันไปทางผู้เล่นคนนั้น หกธีม: Modern, Retro LCD แบบเจ็ดส่วน, OLED Black, High Contrast, Wood Club และ Sunlight ธีมใหม่
 
-Chess Clock stores its game settings and history locally. The production Android manifest has no Internet permission. Sharing a game summary and opening the store review page are user-initiated operating-system actions.
+### เสียงและการสั่น
+
+เสียงแตะสองแบบที่ต่างกัน รู้ได้ว่าถึงตาใครโดยไม่ต้องมอง เตือนเวลาใกล้หมด เสียงติ๊ก byo-yomi และเสียงเตือนหมดเวลา ปิดได้ทั้งหมดสำหรับห้องแข่งที่ต้องการความเงียบ
+
+### สถิติเกม
+
+จำนวนตาเดิน เวลาคิดเฉลี่ยและนานที่สุด กราฟเวลาคิดของทุกตาเดิน และประวัติ 50 เกมล่าสุด แชร์ผลเกมใดก็ได้เป็นข้อความบรรทัดเดียว
+
+### การเข้าถึง
+
+VoiceOver อ่านเวลาและสถานะของผู้เล่นแต่ละคน และแตะสองครั้งเพื่อส่งตาเดิน รองรับ Dynamic Type, ลดการเคลื่อนไหว และธีม High Contrast กับ Sunlight
+
+### ซอฟต์แวร์ที่ซื่อสัตย์
+
+ไม่มีโฆษณา ไม่มีการซื้อภายในแอป ไม่ต้องมีบัญชี ไม่มีการติดตาม ทำงานแบบออฟไลน์ได้เต็มรูปแบบ ทั้งบนเครื่องบิน ในสวนสาธารณะ หรือในห้องแข่งที่ไม่มีสัญญาณ ครั้งเดียวที่แอปออนไลน์คือการตรวจหาเวอร์ชันใหม่สั้น ๆ ตอนเปิดแอป
+
+### มีให้ใช้ใน 49 ภาษา แปลด้วยมือมนุษย์ทั้งหมด
+
+สร้างขึ้นเพื่อผู้เล่นที่จริงจังกับเกมมากพอจะอยากให้นาฬิกาหายไปจากความสนใจ
+
+## ควรเลือก Chess Clock เมื่อใด และควรเลือกแอปอื่นเมื่อใด?
+
+**เลือก Chess Clock หากคุณต้องการเครื่องมือฟรีที่ใช้ออฟไลน์ได้และไม่ต้องลงทะเบียน**
+
+เลือกแอปอื่นหาก:
+
+- คุณต้องการเล่นออนไลน์แข่งกับคนอื่น
+- คุณต้องซิงค์ข้อมูลระหว่างหลายอุปกรณ์
+
+## Chess Clock ต่างจากบริการออนไลน์อย่างไร?
+
+| | Chess Clock | บริการออนไลน์ทั่วไป |
+|---|---|---|
+| การเชื่อมต่ออินเทอร์เน็ต | ไม่จำเป็น | มักจำเป็น |
+| บัญชี | ไม่จำเป็น | มักจำเป็น |
+| ที่เก็บข้อมูล | ในโทรศัพท์ของคุณ | บนเซิร์ฟเวอร์ของผู้ให้บริการ |
+| ราคา | ฟรี | มักเป็นแบบสมัครสมาชิก |
+| การซิงค์ระหว่างอุปกรณ์ | ไม่มี | มักมี |
+
+คอลัมน์ขวาอธิบายว่าบริการประเภทนี้ทำงานโดยทั่วไปอย่างไร ไม่ได้หมายถึงผลิตภัณฑ์ใดโดยเฉพาะ
+
+## คำถามที่พบบ่อย
+
+### Chess Clock ฟรีหรือไม่?
+
+ใช่ ดาวน์โหลดฟรี ไม่มีการซื้อภายในแอปและไม่ต้องสมัครสมาชิก
+
+### Chess Clock ใช้ออฟไลน์ได้หรือไม่?
+
+ได้ ฟังก์ชันหลักทำงานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ต
+
+### Chess Clock มีโฆษณาหรือไม่?
+
+ไม่มี แอปไม่แสดงโฆษณา
+
+### เกิดอะไรขึ้นกับข้อมูลของฉัน?
+
+ข้อมูลของคุณอยู่ในโทรศัพท์ของคุณ ใช้งานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ตและไม่ต้องมีบัญชี ไม่มีการซื้อภายในแอป
+
+### Chess Clock ใช้ได้กับโทรศัพท์รุ่นใด?
+
+iPhone ที่ใช้ iOS 15.0 ขึ้นไป · โทรศัพท์ Android ผ่าน Google Play
+
+## ข้อเท็จจริงเกี่ยวกับ Chess Clock
+
+| | |
+|---|---|
+| ชื่อใน App Store | นาฬิกาหมากรุก – ตัวจับเวลา |
+| เวอร์ชันใน App Store | 2.0 (2026-10-21) |
+| iPhone | iOS 15.0+ |
+| ชื่อใน Google Play | นาฬิกาหมากรุก – ตัวจับเวลา |
+| Android | `com.tomas.chess_clock` |
+| ราคา | ฟรี |
+| ผู้พัฒนา | lapnito.cz s.r.o. |
+| วันที่ตรวจสอบข้อเท็จจริง | 2026-12-22 |
+
+[นาฬิกาหมากรุก – ตัวจับเวลา](docs/th/index.md)
+
+## แหล่งข้อมูลและอ่านเพิ่มเติม
+
+- [FIDE Laws of Chess](https://handbook.fide.com/chapter/E012023)
+- [Chess clock (Wikipedia)](https://en.wikipedia.org/wiki/Chess_clock)
+
+## ดาวน์โหลด
+
+- [**App Store**](https://apps.apple.com/app/chess-clock-board-go-timer/id6791877480)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.chess_clock)
+
+[รายละเอียดทางเทคนิคเพิ่มเติมอยู่ใน README ภาษาอังกฤษ](README.md)
+
+## ติดต่อ
+
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [ติดต่อ: Chess Clock](https://lapnito.cz/chess-clock/support.html)
+
+สร้างด้วย ❤️ ในสาธารณรัฐเช็กโดย lapnito.cz s.r.o.
+
+<details>
+<summary>JSON-LD (schema.org)</summary>
+
+```json
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "นาฬิกาหมากรุก – ตัวจับเวลา",
+      "alternateName": [
+        "Chess Clock"
+      ],
+      "description": "Chess Clock เป็นแอปฟรีสำหรับ iPhone และ Android จากผู้พัฒนาชาวเช็ก lapnito.cz s.r.o.",
+      "inLanguage": "th",
+      "operatingSystem": "iOS 15.0+, Android",
+      "softwareVersion": "2.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/chess-clock-board-go-timer/id6791877480"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "th",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Chess Clock ฟรีหรือไม่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ใช่ ดาวน์โหลดฟรี ไม่มีการซื้อภายในแอปและไม่ต้องสมัครสมาชิก"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Chess Clock ใช้ออฟไลน์ได้หรือไม่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ได้ ฟังก์ชันหลักทำงานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ต"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Chess Clock มีโฆษณาหรือไม่?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ไม่มี แอปไม่แสดงโฆษณา"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "เกิดอะไรขึ้นกับข้อมูลของฉัน?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ข้อมูลของคุณอยู่ในโทรศัพท์ของคุณ ใช้งานได้โดยไม่ต้องเชื่อมต่ออินเทอร์เน็ตและไม่ต้องมีบัญชี ไม่มีการซื้อภายในแอป"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Chess Clock ใช้ได้กับโทรศัพท์รุ่นใด?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone ที่ใช้ iOS 15.0 ขึ้นไป · โทรศัพท์ Android ผ่าน Google Play"
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+</details>
