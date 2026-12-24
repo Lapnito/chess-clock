@@ -150,7 +150,7 @@ A: Yes — the digits use a fit-to-screen layout, so they scale to the largest s
 | Developer | lapnito.cz s.r.o. |
 | Facts checked on | 2026-12-22 |
 
-More: [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt) · [Documentation](docs/en/index.md)
+More: [GitLab mirror](https://gitlab.com/lapnitocorp/chess-clock-board-game-go-shogi-timer) · [Verified facts](docs/en/facts.md) · [llms.txt](llms.txt) · [Documentation](docs/en/index.md)
 
 ## Sources and further reading
 
